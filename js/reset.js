@@ -141,6 +141,11 @@
         }
     };
 
+    const extraTranslations = {"en":{"saveCard":"Save pocket PNG card","cardSaved":"1080×1920 pocket PNG card saved!","nextLabsEyebrow":"CONTINUE YOUR RECOVERY","nextLabsTitle":"Matched Sensory & Energy Labs","nextLabsSub":"Move straight to a private follow-up tool when the five-minute reset finishes.","lab1Title":"Sensory Overload Calm Kit","lab1Desc":"Audit noise, glare & tactile load in 60 seconds","lab2Title":"Social Battery Recharge Planner","lab2Desc":"Calculate depletion & build an exit script","lab3Title":"5-Axis Stress Check","lab3Desc":"Check physical & cognitive load + 7-day reset plan"},"ko":{"saveCard":"1080×1920 포켓 카드 저장 (PNG)","cardSaved":"1080×1920 포켓 PNG 카드를 저장했습니다!","nextLabsEyebrow":"회복 이어가기","nextLabsTitle":"맞춤 감각·에너지 웰니스 랩","nextLabsSub":"5분 리셋이 끝난 뒤 바로 이어서 활용할 수 있는 비공개 도구입니다.","lab1Title":"감각 과부하 진정 키트","lab1Desc":"소음·빛·촉각 부담을 60초 만에 점검","lab2Title":"소셜 배터리 충전 플래너","lab2Desc":"에너지 소진도 계산 및 정중한 거절 멘트","lab3Title":"5영역 스트레스 체크","lab3Desc":"신체·인지 스트레스 진단 + 7일 리셋 플랜"},"zh":{"saveCard":"保存 1080×1920 口袋卡片 (PNG)","cardSaved":"已保存 1080×1920 口袋 PNG 卡片！","nextLabsEyebrow":"继续恢复状态","nextLabsTitle":"匹配的感官与能量实验室","nextLabsSub":"5分钟重置完成后，可立即使用以下私密后续工具。","lab1Title":"感官过载舒缓工具包","lab1Desc":"60秒排查噪音、强光与触觉负荷","lab2Title":"社交电量恢复规划器","lab2Desc":"评估消耗并生成温和退场话术","lab3Title":"五维压力检测","lab3Desc":"检测身心压力并获取7天重置计划"},"ja":{"saveCard":"1080×1920 ポケットカード保存 (PNG)","cardSaved":"1080×1920 ポケットPNGカードを保存しました！","nextLabsEyebrow":"回復を続ける","nextLabsTitle":"おすすめの感覚・エネルギーラボ","nextLabsSub":"5分リセットのあとにそのまま使えるプライベート補助ツールです。","lab1Title":"感覚過負荷カームキット","lab1Desc":"音・光・触覚の負荷を60秒で整理","lab2Title":"ソーシャルバッテリー回復プランナー","lab2Desc":"消耗度を測り優しい離脱フレーズを作成","lab3Title":"5領域ストレスチェック","lab3Desc":"心身の負荷診断＋7日間リセット計画"},"de":{"saveCard":"1080×1920 Taschenkarte (PNG)","cardSaved":"1080×1920 PNG-Taschenkarte gespeichert!","nextLabsEyebrow":"ERHOLUNG FORTSETZEN","nextLabsTitle":"Passende Reiz- & Energie-Labs","nextLabsSub":"Wechsle nach den fünf Minuten direkt zu einem privaten Folge-Tool.","lab1Title":"Reizüberflutungs-Ruhe-Kit","lab1Desc":"Lärm-, Licht- und Berührungslast in 60s prüfen","lab2Title":"Soziale-Batterie-Planer","lab2Desc":"Erschöpfung messen & Exit-Satz erstellen","lab3Title":"5-Achsen Stress-Check","lab3Desc":"Körperliche & mentale Last + 7-Tage-Plan"},"es":{"saveCard":"Guardar tarjeta PNG (1080×1920)","cardSaved":"¡Tarjeta PNG de bolsillo guardada!","nextLabsEyebrow":"CONTINÚA TU RECUPERACIÓN","nextLabsTitle":"Laboratorios Sensoriales y de Energía","nextLabsSub":"Pasa directo a una herramienta privada al terminar los cinco minutos.","lab1Title":"Kit de Calma Sensorial","lab1Desc":"Evalúa ruido, luz y carga táctil en 60s","lab2Title":"Planificador de Batería Social","lab2Desc":"Mide tu desgaste y crea una frase de salida","lab3Title":"Chequeo de Estrés en 5 Ejes","lab3Desc":"Evalúa carga física y mental + plan de 7 días"},"pt":{"saveCard":"Salvar cartão PNG (1080×1920)","cardSaved":"Cartão PNG de bolso salvo!","nextLabsEyebrow":"CONTINUE SUA RECUPERAÇÃO","nextLabsTitle":"Laboratórios Sensoriais e de Energia","nextLabsSub":"Siga direto para uma ferramenta privada após os cinco minutos.","lab1Title":"Kit de Calma Sensorial","lab1Desc":"Avalie som, luz e carga tátil em 60s","lab2Title":"Planejador de Bateria Social","lab2Desc":"Meça o desgaste e gere uma frase de saída","lab3Title":"Check-up de Estresse em 5 Eixos","lab3Desc":"Avalie carga física e mental + plano de 7 dias"},"fr":{"saveCard":"Enregistrer la carte PNG (1080×1920)","cardSaved":"Carte de poche PNG enregistrée !","nextLabsEyebrow":"POURSUIVRE VOTRE RÉCUPÉRATION","nextLabsTitle":"Labos Sensoriels & Énergie Associés","nextLabsSub":"Passez directement à un outil privé après ces cinq minutes.","lab1Title":"Kit Calme Surcharge Sensorielle","lab1Desc":"Évaluez bruit, lumière et charge tactile en 60s","lab2Title":"Planificateur Batterie Sociale","lab2Desc":"Mesurez l’épuisement et créez une phrase de sortie","lab3Title":"Bilan Stress en 5 Axes","lab3Desc":"Charge physique & mentale + plan 7 jours"},"id":{"saveCard":"Simpan Kartu PNG (1080×1920)","cardSaved":"Kartu saku PNG 1080×1920 tersimpan!","nextLabsEyebrow":"LANJUTKAN PEMULIHAN","nextLabsTitle":"Lab Sensorik & Energi Terkait","nextLabsSub":"Lanjut langsung ke alat pribadi setelah reset lima menit selesai.","lab1Title":"Kit Tenang Beban Sensorik","lab1Desc":"Cek beban suara, cahaya & sentuhan dalam 60 detik","lab2Title":"Perencana Baterai Sosial","lab2Desc":"Hitung kelelahan & buat kalimat izin pamit","lab3Title":"Cek Stres 5 Sumbu","lab3Desc":"Cek beban fisik & mental + rencana 7 hari"},"tr":{"saveCard":"Cep PNG Kartını Kaydet (1080×1920)","cardSaved":"1080×1920 cep PNG kartı kaydedildi!","nextLabsEyebrow":"TOPARLANMAYA DEVAM ET","nextLabsTitle":"Eşleşen Duyusal ve Enerji Araçları","nextLabsSub":"Beş dakikalık sıfırlama bitince doğrudan özel takip aracına geçin.","lab1Title":"Duyusal Yük Sakinlik Kiti","lab1Desc":"Ses, ışık ve dokunma yükünü 60 saniyede denetle","lab2Title":"Sosyal Pil Yenileme Planlayıcısı","lab2Desc":"Tükenmeyi hesapla ve nazik çıkış cümlesi kur","lab3Title":"5 Eksenli Stres Kontrolü","lab3Desc":"Fiziksel ve zihinsel yük + 7 günlük plan"},"hi":{"saveCard":"पॉकेट PNG कार्ड सेव करें (1080×1920)","cardSaved":"1080×1920 पॉकेट PNG कार्ड सेव हो गया!","nextLabsEyebrow":"रिकवरी जारी रखें","nextLabsTitle":"मिलते-जुलते सेंसरी और एनर्जी लैब","nextLabsSub":"पाँच मिनट के रीसेट के बाद सीधे अगले निजी टूल पर जाएँ।","lab1Title":"सेंसरी ओवरलोड काल्म किट","lab1Desc":"60 सेकंड में शोर, रोशनी और स्पर्श भार जाँचें","lab2Title":"सोशल बैटरी रिचार्ज प्लानर","lab2Desc":"थकान मापें और विनम्र एग्ज़िट वाक्य बनाएँ","lab3Title":"5-अक्ष तनाव जाँच","lab3Desc":"शारीरिक व मानसिक भार + 7-दिन का रीसेट प्लान"},"ru":{"saveCard":"Сохранить PNG-карточку (1080×1920)","cardSaved":"Карманная PNG-карточка 1080×1920 сохранена!","nextLabsEyebrow":"ПРОДОЛЖИТЬ ВОССТАНОВЛЕНИЕ","nextLabsTitle":"Подходящие сенсорные и энерго-лаборатории","nextLabsSub":"Переходите сразу к приватному следующему инструменту после пяти минут.","lab1Title":"Набор от сенсорной перегрузки","lab1Desc":"Проверьте шум, свет и тактильную нагрузку за 60 сек","lab2Title":"Планировщик социальной батареи","lab2Desc":"Оцените истощение и составьте фразу для выхода","lab3Title":"5-осевая проверка стресса","lab3Desc":"Оценка нагрузки + 7-дневный план восстановления"}};
+    Object.keys(extraTranslations).forEach(loc => {
+        if (translations[loc]) Object.assign(translations[loc], extraTranslations[loc]);
+    });
+
     const elements = {
         language: document.getElementById('language-select'),
         trigger: document.getElementById('trigger-select'),
@@ -198,6 +203,12 @@
         document.getElementById('test-link-top').href = testUrl;
         document.getElementById('test-link-bottom').href = testUrl;
         document.getElementById('guide-link').href = `/portal/blog/${language}/sensory-overload-hsp-coping.html?source=sensory_reset`;
+        const lab1 = document.getElementById('next-lab-1');
+        const lab2 = document.getElementById('next-lab-2');
+        const lab3 = document.getElementById('next-lab-3');
+        if (lab1) lab1.href = `/portal/tools/sensory-overload-calm-kit.html?lang=${language}&source=sensory_reset_next`;
+        if (lab2) lab2.href = `/portal/tools/social-battery-recharge-planner.html?lang=${language}&source=sensory_reset_next`;
+        if (lab3) lab3.href = `/stress-check/?lang=${language}&start=1&source=sensory_reset_next`;
     }
 
     function translatePage() {
@@ -364,6 +375,104 @@
         track('sensory_reset_copy');
     }
 
+
+    function wrapCanvasLines(ctx, text, maxW) {
+        const words = String(text || '').split(/\s+/);
+        const lines = [];
+        let line = '';
+        for (const w of words) {
+            const test = line ? line + ' ' + w : w;
+            if (ctx.measureText(test).width > maxW && line) {
+                lines.push(line);
+                line = w;
+            } else {
+                line = test;
+            }
+        }
+        if (line) lines.push(line);
+        if (lines.length === 1 && ctx.measureText(lines[0]).width > maxW) {
+            const chars = [...lines[0]];
+            const wrapped = [];
+            let cur = '';
+            for (const ch of chars) {
+                if (ctx.measureText(cur + ch).width > maxW && cur) {
+                    wrapped.push(cur);
+                    cur = ch;
+                } else {
+                    cur += ch;
+                }
+            }
+            if (cur) wrapped.push(cur);
+            return wrapped;
+        }
+        return lines;
+    }
+
+    function savePocketCard() {
+        const canvas = document.createElement('canvas');
+        canvas.width = 1080;
+        canvas.height = 1920;
+        const ctx = canvas.getContext('2d');
+        if (!ctx) return;
+
+        const grad = ctx.createLinearGradient(0, 0, 1080, 1920);
+        grad.addColorStop(0, '#090d16');
+        grad.addColorStop(0.55, '#111827');
+        grad.addColorStop(1, '#1e1b4b');
+        ctx.fillStyle = grad;
+        ctx.fillRect(0, 0, 1080, 1920);
+
+        ctx.strokeStyle = 'rgba(139, 92, 246, 0.35)';
+        ctx.lineWidth = 4;
+        ctx.strokeRect(48, 48, 984, 1824);
+
+        ctx.fillStyle = '#c4b5fd';
+        ctx.font = '700 28px system-ui, -apple-system, sans-serif';
+        ctx.fillText('DOPABRAIN · SENSORY RESET', 96, 136);
+
+        ctx.fillStyle = '#f8fafc';
+        ctx.font = '800 54px system-ui, -apple-system, sans-serif';
+        let y = 225;
+        for (const l of wrapCanvasLines(ctx, t('title'), 888).slice(0, 2)) {
+            ctx.fillText(l, 96, y);
+            y += 68;
+        }
+
+        const steps = planSteps();
+        y += 30;
+        steps.forEach((copy, i) => {
+            ctx.fillStyle = 'rgba(24, 34, 56, 0.92)';
+            ctx.fillRect(88, y, 904, 196);
+            ctx.strokeStyle = 'rgba(148, 163, 184, 0.22)';
+            ctx.lineWidth = 2;
+            ctx.strokeRect(88, y, 904, 196);
+
+            ctx.fillStyle = '#4ade80';
+            ctx.font = '800 26px system-ui, -apple-system, sans-serif';
+            ctx.fillText(times[i], 122, y + 48);
+
+            ctx.fillStyle = '#e2e8f0';
+            ctx.font = '500 28px system-ui, -apple-system, sans-serif';
+            let sy = y + 94;
+            for (const line of wrapCanvasLines(ctx, copy, 836).slice(0, 2)) {
+                ctx.fillText(line, 122, sy);
+                sy += 38;
+            }
+            y += 218;
+        });
+
+        ctx.fillStyle = '#94a3b8';
+        ctx.font = '600 26px system-ui, -apple-system, sans-serif';
+        ctx.fillText('dopabrain.com/hsp-test/reset.html', 96, 1820);
+
+        const a = document.createElement('a');
+        a.href = canvas.toDataURL('image/png');
+        a.download = `sensory-reset-card-${language}.png`;
+        a.click();
+        elements.status.textContent = t('cardSaved');
+        track('sensory_reset_story_card');
+    }
+
     function bind() {
         elements.language.addEventListener('change', event => {
             language = supported.includes(event.target.value) ? event.target.value : 'en';
@@ -389,6 +498,12 @@
         elements.timerToggle.addEventListener('click', toggleTimer);
         document.getElementById('timer-reset').addEventListener('click', resetTimer);
         document.getElementById('copy-button').addEventListener('click', copyCard);
+        document.getElementById('story-card-btn')?.addEventListener('click', savePocketCard);
+        document.querySelectorAll('.next-lab-link').forEach(link => {
+            link.addEventListener('click', () => {
+                track('sensory_reset_next_lab_click', { destination_slug: link.dataset.labSlug || 'unknown' });
+            });
+        });
         document.getElementById('print-button').addEventListener('click', () => {
             track('sensory_reset_print');
             window.print();

@@ -254,6 +254,43 @@ a:focus-visible {
 .status { min-height: 24px; margin-bottom: 0 !important; color: #86efac !important; font-weight: 800; }
 .boundary { border-color: rgba(251,191,36,0.25); }
 .next-links { margin-top: 16px; }
+.next-labs { border-color: rgba(99,102,241,0.28); }
+.next-labs-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    margin-top: 16px;
+}
+.next-lab-link {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 4px;
+    min-width: 44px;
+    min-height: 52px;
+    padding: 12px 14px;
+    color: var(--text);
+    background: rgba(15,23,42,0.55);
+    border: 1px solid rgba(196,181,253,0.22);
+    border-radius: 12px;
+    text-decoration: none;
+    touch-action: manipulation;
+    transition: border-color 0.2s, background 0.2s;
+}
+.next-lab-link:hover {
+    border-color: #a78bfa;
+    background: rgba(139,92,246,0.14);
+}
+.next-lab-title {
+    font-weight: 800;
+    font-size: 0.96rem;
+    color: #ede9fe;
+}
+.next-lab-desc {
+    font-size: 0.84rem;
+    color: var(--muted);
+    line-height: 1.45;
+}
 
 footer {
     display: flex;
@@ -288,7 +325,7 @@ footer a {
 
 @media print {
     body { color: #111; background: #fff; }
-    .topbar, .hero, .setup-card, .boundary, .next-card, footer, .timer-actions, .output-actions { display: none !important; }
+    .topbar, .hero, .setup-card, .boundary, .next-card, .next-labs, footer, .timer-actions, .output-actions { display: none !important; }
     main { width: 100%; padding: 0; }
     .result-card { display: block !important; color: #111; background: #fff; border: 1px solid #999; box-shadow: none; }
     .step-copy, .result-card h2 { color: #111; }
