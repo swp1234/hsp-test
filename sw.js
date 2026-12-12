@@ -1,4 +1,4 @@
-const CACHE_NAME = 'hsp-test-v8-reset-labs';
+const CACHE_NAME = 'hsp-test-v9-bridge220';
 const STATIC_ASSETS = [
     './',
     './index.html',
