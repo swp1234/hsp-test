@@ -1,6 +1,25 @@
 // HSP Sensory Preferences Check
 (async function initApp() {
     const CATEGORIES = ['sound', 'visual', 'touch', 'emotion', 'social'];
+    const STORY_CARD_FONT = '"Outfit", "Noto Sans KR", "Noto Sans JP", "Noto Sans SC", "Noto Sans Devanagari", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
+    const STORY_CARD_I18N = {
+        en: { rendering: '\u23F3 Rendering...', shared: '\u2713 Shared!', saved: '\u2713 Saved to Photos!', shareTitle: 'My Sensory Processing Profile', shareText: 'Explore your sensory preferences on DopaBrain: https://dopabrain.com/hsp-test/', subtitle: 'Private Cognitive Reflection \u2022 DOES Framework', domainsHeader: 'SENSORY DOMAINS TOLERANCE', boxTitle: '\u{1F33F} Sensory Processing Insight', boxLine1: 'Sensory sensitivity reflects deep neural processing and subtlety detection.', boxLine2: 'Prioritize quiet decompression zones to preserve autonomic energy.', footerNote: 'Private client-side reflection \u2022 0 tracking of personal answers' },
+        ko: { rendering: '\u23F3 생성 중...', shared: '\u2713 공유 완료!', saved: '\u2713 이미지 저장 완료!', shareTitle: '나의 감각 처리 프로필', shareText: 'DopaBrain에서 감각 민감성 프로필을 확인해 보세요: https://dopabrain.com/hsp-test/', subtitle: '로컬 비공개 성찰 \u2022 DOES 감각 모델', domainsHeader: '5대 감각 영역 수용도', boxTitle: '\u{1F33F} 감각 처리 인사이트', boxLine1: '높은 감각 민감성은 세밀한 자극 인식과 깊은 정보 처리를 반영합니다.', boxLine2: '조용한 휴식 공간을 확보해 자율신경 에너지를 보호하세요.', footerNote: '브라우저 로컬 비공개 요약 \u2022 개인 응답 추적 없음' },
+        zh: { rendering: '\u23F3 生成中...', shared: '\u2713 已分享!', saved: '\u2713 已保存图片!', shareTitle: '我的高敏感感官档案', shareText: '在 DopaBrain 探索你的感官偏好：https://dopabrain.com/hsp-test/', subtitle: '本地隐私自测 \u2022 DOES 感官框架', domainsHeader: '五大感官维度耐受度', boxTitle: '\u{1F33F} 感官处理洞察', boxLine1: '高度感官敏感反映了更深层的神经加工与细节察觉力。', boxLine2: '为自己保留安静的减压空间，有助于恢复自主神经能量。', footerNote: '纯浏览器本地反思 \u2022 零个人回答追踪' },
+        ja: { rendering: '\u23F3 作成中...', shared: '\u2713 共有しました!', saved: '\u2713 画像を保存しました!', shareTitle: '私の感覚処理プロフィール', shareText: 'DopaBrainで感覚特性をチェック: https://dopabrain.com/hsp-test/', subtitle: 'ローカル非公開リフレクション \u2022 DOESモデル', domainsHeader: '5つの感覚ドメイン受容度', boxTitle: '\u{1F33F} 感覚処理インサイト', boxLine1: '感覚の繊細さは深い神経処理と微細な変化への気づきを示します。', boxLine2: '静かな休息スペースを確保し自律神経のエネルギーを守りましょう。', footerNote: 'ブラウザ完結のプライベート集計 \u2022 回答ログ送信なし' },
+        es: { rendering: '\u23F3 Generando...', shared: '\u2713 ¡Compartido!', saved: '\u2713 ¡Guardado en fotos!', shareTitle: 'Mi perfil de sensibilidad sensorial', shareText: 'Explora tus preferencias sensoriales en DopaBrain: https://dopabrain.com/hsp-test/', subtitle: 'Reflexión privada \u2022 Modelo DOES', domainsHeader: 'TOLERANCIA POR DOMINIO SENSORIAL', boxTitle: '\u{1F33F} Clave de procesamiento sensorial', boxLine1: 'La alta sensibilidad refleja procesamiento profundo y atención al detalle.', boxLine2: 'Reserva zonas tranquilas para recargar tu energía autonómica.', footerNote: 'Resumen privado en el navegador \u2022 0 rastreo de respuestas' },
+        pt: { rendering: '\u23F3 Gerando...', shared: '\u2713 Compartilhado!', saved: '\u2713 Salvo nas fotos!', shareTitle: 'Meu perfil de sensibilidade sensorial', shareText: 'Explore suas preferências sensoriais no DopaBrain: https://dopabrain.com/hsp-test/', subtitle: 'Reflexão privada \u2022 Modelo DOES', domainsHeader: 'TOLERÂNCIA POR DOMÍNIO SENSORIAL', boxTitle: '\u{1F33F} Visão de processamento sensorial', boxLine1: 'A sensibilidade reflete processamento profundo e percepção de sutilezas.', boxLine2: 'Priorize pausas silenciosas para preservar sua energia autonômica.', footerNote: 'Resumo local privado \u2022 0 rastreamento de respostas' },
+        de: { rendering: '\u23F3 Wird erstellt...', shared: '\u2713 Geteilt!', saved: '\u2713 Gespeichert!', shareTitle: 'Mein Sensorik-Profil', shareText: 'Entdecke dein Reizprofil auf DopaBrain: https://dopabrain.com/hsp-test/', subtitle: 'Private Selbstreflexion \u2022 DOES-Modell', domainsHeader: 'REIZTOLERANZ NACH BEREICH', boxTitle: '\u{1F33F} Reizverarbeitungshinweis', boxLine1: 'Hohe Sensibilität zeigt tiefe Informationsverarbeitung und Feinwahrnehmung.', boxLine2: 'Plane ruhige Rückzugszonen ein, um autonome Energie zu schonen.', footerNote: 'Lokale Auswertung im Browser \u2022 Kein Antwort-Tracking' },
+        fr: { rendering: '\u23F3 Création...', shared: '\u2713 Partagé !', saved: '\u2713 Enregistré !', shareTitle: 'Mon profil sensoriel', shareText: 'Explorez votre profil sensoriel sur DopaBrain : https://dopabrain.com/hsp-test/', subtitle: 'Réflexion privée \u2022 Modèle DOES', domainsHeader: 'TOLÉRANCE DES DOMAINES SENSORIELS', boxTitle: '\u{1F33F} Repère sensoriel', boxLine1: 'La sensibilité sensorielle reflète un traitement fin et profond.', boxLine2: 'Aménagez des pauses calmes pour préserver votre énergie autonome.', footerNote: 'Synthèse locale privée \u2022 Aucun suivi des réponses' },
+        ru: { rendering: '\u23F3 Создание...', shared: '\u2713 Поделились!', saved: '\u2713 Сохранено!', shareTitle: 'Мой сенсорный профиль', shareText: 'Изучите свою сенсорную чувствительность на DopaBrain: https://dopabrain.com/hsp-test/', subtitle: 'Личная рефлексия \u2022 Модель DOES', domainsHeader: 'СЕНСОРНАЯ УСТОЙЧИВОСТЬ', boxTitle: '\u{1F33F} Сенсорный инсайт', boxLine1: 'Высокая чувствительность отражает глубокую обработку сигналов и деталей.', boxLine2: 'Выделяйте тихие паузы, чтобы беречь ресурс нервной системы.', footerNote: 'Приватный расчёт в браузере \u2022 Без отслеживания ответов' },
+        hi: { rendering: '\u23F3 बन रहा है...', shared: '\u2713 शेयर किया गया!', saved: '\u2713 फ़ोटो में सेव!', shareTitle: 'मेरा सेंसरी प्रोफ़ाइल कार्ड', shareText: 'DopaBrain पर अपनी सेंसरी संवेदनशीलता जानें: https://dopabrain.com/hsp-test/', subtitle: 'निजी संज्ञानात्मक समीक्षा \u2022 DOES मॉडल', domainsHeader: 'सेंसरी डोमेन सहनशीलता', boxTitle: '\u{1F33F} सेंसरी प्रोसेसिंग अंतर्दृष्टि', boxLine1: 'उच्च संवेदनशीलता गहरी प्रोसेसिंग और सूक्ष्म विवरण पहचान को दर्शाती है।', boxLine2: 'अपनी ऊर्जा बचाने के लिए शांत विश्राम समय प्राथमिकता में रखें।', footerNote: 'ब्राउज़र में निजी सारांश \u2022 उत्तरों की कोई ट्रैकिंग नहीं' },
+        id: { rendering: '\u23F3 Membuat...', shared: '\u2713 Dibagikan!', saved: '\u2713 Tersimpan!', shareTitle: 'Profil Pemrosesan Sensorik Saya', shareText: 'Jelajahi profil sensorik Anda di DopaBrain: https://dopabrain.com/hsp-test/', subtitle: 'Refleksi Pribadi \u2022 Kerangka DOES', domainsHeader: 'TOLERANSI DOMAIN SENSORIK', boxTitle: '\u{1F33F} Wawasan Pemrosesan Sensorik', boxLine1: 'Kepekaan tinggi mencerminkan pemrosesan mendalam dan kejelian detail.', boxLine2: 'Prioritaskan zona tenang untuk menjaga energi sistem saraf.', footerNote: 'Ringkasan privat di browser \u2022 Tanpa pelacakan jawaban' },
+        tr: { rendering: '\u23F3 Hazırlanıyor...', shared: '\u2713 Paylaşıldı!', saved: '\u2713 Kaydedildi!', shareTitle: 'Duyusal İşleme Profilim', shareText: 'DopaBrain üzerinde duyusal profilini keşfet: https://dopabrain.com/hsp-test/', subtitle: 'Özel Bilişsel Yansıma \u2022 DOES Çerçevesi', domainsHeader: 'DUYUSAL ALAN DAYANIKLILIĞI', boxTitle: '\u{1F33F} Duyusal İşleme İçgörüsü', boxLine1: 'Duyusal hassasiyet derin sinirsel işlemeyi ve ince detay farkındalığını yansıtır.', boxLine2: 'Otonom enerjiyi korumak için sessiz dinlenme alanları açın.', footerNote: 'Tarayıcı içi özel özet \u2022 Yanıt takibi yok' }
+    };
+    function getStoryCopy() {
+        const lang = ((typeof i18n !== 'undefined' && i18n.getCurrentLanguage && i18n.getCurrentLanguage()) || document.documentElement.lang || 'en').slice(0, 2).toLowerCase();
+        return STORY_CARD_I18N[lang] || STORY_CARD_I18N.en;
+    }
     const LEVELS_PER_CAT = 4;
     const RESULT_CONFIG = [
         { min: 0, max: 20, color: '#4a90d9' },
@@ -445,9 +464,10 @@
     }
 
     function generateAndShareCard() {
+        const sc = getStoryCopy();
         const btn = storyCardBtn;
         const orig = btn ? btn.textContent : '';
-        if (btn) { btn.textContent = '⏳ Rendering...'; btn.disabled = true; }
+        if (btn) { btn.textContent = sc.rendering; btn.disabled = true; }
 
         try {
             const canvas = renderStoryCardCanvas();
@@ -461,15 +481,15 @@
                     try {
                         await navigator.share({
                             files: [file],
-                            title: 'My Sensory Processing Profile',
-                            text: 'Explore your sensory preferences on DopaBrain: https://dopabrain.com/hsp-test/'
+                            title: sc.shareTitle,
+                            text: sc.shareText
                         });
                         trackEvent('hsp_share_click', {
                             app_name: 'hsp-test',
                             event_category: 'hsp_test',
                             method: 'story_card_native'
                         });
-                        if (btn) { btn.textContent = '✓ Shared!'; setTimeout(() => { btn.textContent = orig; btn.disabled = false; }, 2500); }
+                        if (btn) { btn.textContent = sc.shared; setTimeout(() => { btn.textContent = orig; btn.disabled = false; }, 2500); }
                         return;
                     } catch (shareErr) {
                         if (shareErr.name === 'AbortError') {
@@ -493,7 +513,7 @@
                     event_category: 'hsp_test',
                     method: 'story_card_download'
                 });
-                if (btn) { btn.textContent = '✓ Saved to Photos!'; setTimeout(() => { btn.textContent = orig; btn.disabled = false; }, 2500); }
+                if (btn) { btn.textContent = sc.saved; setTimeout(() => { btn.textContent = orig; btn.disabled = false; }, 2500); }
             }, 'image/png');
         } catch (err) {
             console.warn('Sensory story card failed:', err);
@@ -502,6 +522,7 @@
     }
 
     function renderStoryCardCanvas() {
+        const sc = getStoryCopy();
         const canvas = document.createElement('canvas');
         canvas.width = 1080;
         canvas.height = 1920;
@@ -541,18 +562,18 @@
         // Top Brand Header
         ctx.textAlign = 'center';
         ctx.fillStyle = '#c084fc';
-        ctx.font = '800 24px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
+        ctx.font = '800 24px ' + STORY_CARD_FONT;
         ctx.letterSpacing = '6px';
         ctx.fillText('D O P A B R A I N', 540, 140);
         ctx.letterSpacing = '0px';
 
         ctx.fillStyle = '#ffffff';
-        ctx.font = '900 48px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
+        ctx.font = '900 46px ' + STORY_CARD_FONT;
         ctx.fillText(t('result.profileTitle') || 'Sensory Processing Profile', 540, 210);
 
         ctx.fillStyle = '#94a3b8';
-        ctx.font = '500 24px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
-        ctx.fillText('Private Cognitive Reflection • DOES Framework', 540, 255);
+        ctx.font = '500 24px ' + STORY_CARD_FONT;
+        ctx.fillText(sc.subtitle, 540, 255);
 
         // Central Meter Ring
         const cx = 540;
@@ -578,18 +599,18 @@
 
         // Center Percent Text
         ctx.fillStyle = '#ffffff';
-        ctx.font = '900 86px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
+        ctx.font = '900 86px ' + STORY_CARD_FONT;
         ctx.fillText(percent + '%', cx, cy + 18);
 
         ctx.fillStyle = '#c084fc';
-        ctx.font = '700 24px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
+        ctx.font = '700 24px ' + STORY_CARD_FONT;
         ctx.fillText(t('result.overallLevel') || 'Prompts Continued', cx, cy + 62);
 
         // Section Title: Category Breakdown
         ctx.textAlign = 'left';
         ctx.fillStyle = '#e2e8f0';
-        ctx.font = '800 28px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
-        ctx.fillText('SENSORY DOMAINS TOLERANCE', 130, 850);
+        ctx.font = '800 28px ' + STORY_CARD_FONT;
+        ctx.fillText(sc.domainsHeader, 130, 850);
 
         // Categories list
         CATEGORIES.forEach((cat, idx) => {
@@ -601,13 +622,13 @@
 
             // Emoji & Name
             ctx.fillStyle = '#ffffff';
-            ctx.font = '700 28px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
+            ctx.font = '700 28px ' + STORY_CARD_FONT;
             ctx.fillText(`${emoji}  ${name}`, 130, y);
 
             // Percent Text
             ctx.textAlign = 'right';
             ctx.fillStyle = '#cbd5e1';
-            ctx.font = '700 26px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
+            ctx.font = '700 26px ' + STORY_CARD_FONT;
             ctx.fillText(`${catPercent}%`, 950, y);
             ctx.textAlign = 'left';
 
@@ -640,24 +661,24 @@
         ctx.stroke();
 
         ctx.fillStyle = '#e9d5ff';
-        ctx.font = '800 26px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
-        ctx.fillText('🌿 Sensory Processing Insight', 160, 1545);
+        ctx.font = '800 26px ' + STORY_CARD_FONT;
+        ctx.fillText(sc.boxTitle, 160, 1545);
 
         ctx.fillStyle = '#cbd5e1';
-        ctx.font = '500 23px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
-        ctx.fillText('Sensory sensitivity reflects deep neural processing and subtlety detection.', 160, 1595);
-        ctx.fillText('Prioritize quiet decompression zones to preserve autonomic energy.', 160, 1635);
+        ctx.font = '500 22px ' + STORY_CARD_FONT;
+        ctx.fillText(sc.boxLine1, 160, 1595);
+        ctx.fillText(sc.boxLine2, 160, 1635);
         ctx.restore();
 
         // Footer Brand & Privacy
         ctx.textAlign = 'center';
         ctx.fillStyle = '#a855f7';
-        ctx.font = '800 28px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
+        ctx.font = '800 28px ' + STORY_CARD_FONT;
         ctx.fillText('dopabrain.com/hsp-test', 540, 1755);
 
         ctx.fillStyle = '#64748b';
-        ctx.font = '500 21px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
-        ctx.fillText('Private client-side reflection • 0 tracking of personal answers', 540, 1795);
+        ctx.font = '500 21px ' + STORY_CARD_FONT;
+        ctx.fillText(sc.footerNote, 540, 1795);
 
         return canvas;
     }
