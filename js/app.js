@@ -52,6 +52,7 @@
     let introCtaViewSent = false;
     let introStickyViewSent = false;
     let introStickyMountTimer = null;
+    let introPrimaryObserver = null;
     let autoStartConsumed = false;
 
     const screens = {
@@ -165,12 +166,21 @@
     }
 
     function removeIntroStickyStart() {
+        if (introPrimaryObserver) {
+            introPrimaryObserver.disconnect();
+            introPrimaryObserver = null;
+        }
         if (introStickyMountTimer) {
             clearTimeout(introStickyMountTimer);
             introStickyMountTimer = null;
         }
         document.querySelector('.hsp-intro-sticky-start')?.remove();
         document.body.classList.remove('has-hsp-intro-sticky-start');
+    }
+
+    function syncIntroStickyVisibility(button, visible) {
+        if (!button) return;
+        button.classList.toggle('is-hidden', Boolean(visible));
     }
 
     function mountIntroStickyStart() {
@@ -184,7 +194,24 @@
         document.body.appendChild(button);
         document.body.classList.add('has-hsp-intro-sticky-start');
         updateIntroStickyLabel();
-        trackIntroStickyView();
+
+        const primaryStart = document.getElementById('btn-start');
+        if (primaryStart && typeof IntersectionObserver === 'function') {
+            const rect = primaryStart.getBoundingClientRect();
+            const initiallyVisible = rect.top < window.innerHeight && rect.bottom > 0;
+            syncIntroStickyVisibility(button, initiallyVisible);
+            introPrimaryObserver = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    syncIntroStickyVisibility(button, entry.isIntersecting);
+                });
+            }, { threshold: 0.15 });
+            introPrimaryObserver.observe(primaryStart);
+        } else {
+            trackIntroStickyView();
+        }
+        if (!button.classList.contains('is-hidden')) {
+            trackIntroStickyView();
+        }
     }
 
     function scheduleIntroStickyStart() {
@@ -702,7 +729,7 @@
 
     function initTheme() {
         if (!themeToggle) return;
-        const savedTheme = localStorage.getItem('app-theme') || 'dark';
+        const savedTheme = localStorage.getItem('app-theme') || 'light';
         document.documentElement.setAttribute('data-theme', savedTheme);
         themeToggle.textContent = savedTheme === 'light' ? '🌙' : '☀️';
         themeToggle.addEventListener('click', () => {
