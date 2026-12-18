@@ -1,10 +1,11 @@
-const CACHE_NAME = 'hsp-test-v12-bridge2027';
+const CACHE_NAME = 'hsp-test-v13-option-d';
 const STATIC_ASSETS = [
     './',
     './index.html',
     './reset.html',
     './map.html',
     './css/style.css',
+    './css/hsp-d.css',
     './css/reset.css',
     './css/map.css',
     './js/app.js',

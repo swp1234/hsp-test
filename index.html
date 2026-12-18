@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light" data-dopabrain-theme="d">
 <head>
     <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
     <meta charset="UTF-8">
@@ -219,14 +219,13 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/hsp-d.css?v=20261218">
     <link rel="stylesheet" href="/portal/css/blog-monetization.css">
 </head>
 <body>
     <a href="#main-content" class="skip-link" data-i18n="a11y.skip">Skip to main</a>
-
-    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">☀️</button>
 
     <div class="app-loader hidden" id="app-loader" aria-hidden="true">
         <div class="loader-content">
@@ -236,46 +235,78 @@
         </div>
     </div>
 
-    <!-- Language Selector -->
-    <div class="language-selector">
-        <button id="lang-toggle" class="lang-btn" aria-label="Choose language" aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu">🌐</button>
-        <div id="lang-menu" class="lang-menu hidden">
-            <button class="lang-option" data-lang="ko">🇰🇷 한국어</button>
-            <button class="lang-option" data-lang="en">🇺🇸 English</button>
-            <button class="lang-option" data-lang="ja">🇯🇵 日本語</button>
-            <button class="lang-option" data-lang="es">🇪🇸 Español</button>
-            <button class="lang-option" data-lang="pt">🇧🇷 Português</button>
-            <button class="lang-option" data-lang="zh">🇨🇳 简体中文</button>
-            <button class="lang-option" data-lang="id">🇮🇩 Bahasa Indonesia</button>
-            <button class="lang-option" data-lang="tr">🇹🇷 Türkçe</button>
-            <button class="lang-option" data-lang="de">🇩🇪 Deutsch</button>
-            <button class="lang-option" data-lang="fr">🇫🇷 Français</button>
-            <button class="lang-option" data-lang="hi">🇮🇳 हिन्दी</button>
-            <button class="lang-option" data-lang="ru">🇷🇺 Русский</button>
-        </div>
-    </div>
+    <div class="hsp-shell">
+        <header class="hsp-site-header">
+            <a href="/" class="hsp-brand" aria-label="DopaBrain Home">
+                <img src="/portal/img/d/logo.svg" alt="" class="hsp-brand-logo" width="34" height="34" decoding="async">
+                <span class="hsp-brand-name">DopaBrain</span>
+            </a>
+            <div class="hsp-header-actions">
+                <div class="language-selector">
+                    <button id="lang-toggle" class="lang-btn" type="button" aria-label="Choose language" aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu">🌐</button>
+                    <div id="lang-menu" class="lang-menu hidden">
+                        <button class="lang-option" data-lang="ko">🇰🇷 한국어</button>
+                        <button class="lang-option" data-lang="en">🇺🇸 English</button>
+                        <button class="lang-option" data-lang="ja">🇯🇵 日本語</button>
+                        <button class="lang-option" data-lang="es">🇪🇸 Español</button>
+                        <button class="lang-option" data-lang="pt">🇧🇷 Português</button>
+                        <button class="lang-option" data-lang="zh">🇨🇳 简体中文</button>
+                        <button class="lang-option" data-lang="id">🇮🇩 Bahasa Indonesia</button>
+                        <button class="lang-option" data-lang="tr">🇹🇷 Türkçe</button>
+                        <button class="lang-option" data-lang="de">🇩🇪 Deutsch</button>
+                        <button class="lang-option" data-lang="fr">🇫🇷 Français</button>
+                        <button class="lang-option" data-lang="hi">🇮🇳 हिन्दी</button>
+                        <button class="lang-option" data-lang="ru">🇷🇺 Русский</button>
+                    </div>
+                </div>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle theme">🌙</button>
+                <a href="/portal/" class="hsp-all-link">전체 도구 ↗</a>
+            </div>
+        </header>
 
     <main id="main-content" tabindex="-1">
         <!-- Intro Screen -->
         <div id="screen-intro" class="screen active">
-            <div class="intro-art-card">
-                <img src="/portal/img/d/hsp.svg" alt="" width="144" height="132" decoding="async">
-            </div>
-            <h1 class="intro-title" data-i18n="app.h1">HSP Sensory Preferences Check</h1>
-            <p class="intro-subtitle" data-i18n="app.subtitle">Private self-reflection · not a diagnosis</p>
-            <div class="hero-badge" data-i18n="app.badge">5 imagined prompt categories</div>
-            <p class="hero-desc" data-i18n="app.heroDesc">Choose where you would stop in each imagined scenario. The summary describes only these choices and does not determine whether you are an HSP.</p>
-            <div class="intro-meta">
-                <span data-i18n="app.info1">5 Senses</span>
-                <span data-i18n="app.info2">~3 Min</span>
-                <span data-i18n="app.info3">Real-Time</span>
-            </div>
-            <div class="intro-cta-panel" data-cta-surface="intro_primary">
-                <button id="btn-start" class="btn-start btn-pulse" data-cta-surface="intro_primary" data-i18n="app.start">Start private check</button>
-                <p class="disclaimer" data-i18n="app.disclaimer">No diagnosis, percentile, population comparison, or account.</p>
+            <div class="hsp-intro-hero">
+                <div class="hsp-intro-copy">
+                    <div class="hero-badge" data-i18n="app.badge">5 imagined prompt categories</div>
+                    <h1 class="intro-title" data-i18n="app.h1">HSP Sensory Preferences Check</h1>
+                    <p class="intro-subtitle" data-i18n="app.subtitle">Private self-reflection · not a diagnosis</p>
+                    <p class="hero-desc" data-i18n="app.heroDesc">Choose where you would stop in each imagined scenario. The summary describes only these choices and does not determine whether you are an HSP.</p>
+                    <div class="intro-meta">
+                        <span data-i18n="app.info1">5 Senses</span>
+                        <span data-i18n="app.info2">~3 Min</span>
+                        <span data-i18n="app.info3">Real-Time</span>
+                    </div>
+                    <div class="intro-cta-panel" data-cta-surface="intro_primary">
+                        <button id="btn-start" class="btn-start btn-pulse" data-cta-surface="intro_primary" data-i18n="app.start">Start private check</button>
+                        <p class="disclaimer" data-i18n="app.disclaimer">No diagnosis, percentile, population comparison, or account.</p>
+                    </div>
+                </div>
+                <div class="hsp-intro-stage" aria-hidden="true">
+                    <div class="hsp-stage-scene">
+                        <svg class="hsp-stage-backdrop" viewBox="0 0 340 255" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="170" cy="128" r="102" fill="#FBFAF5" fill-opacity="0.72"/>
+                            <circle cx="84" cy="64" r="24" fill="#FFE1D3" fill-opacity="0.9"/>
+                            <circle cx="268" cy="176" r="30" fill="#D6EEE2" fill-opacity="0.9"/>
+                            <path d="M52 140 Q68 118 84 140 T116 140" stroke="#9F86E0" stroke-width="3.5" stroke-linecap="round" opacity="0.55"/>
+                            <path d="M230 88 Q244 72 258 88 T286 88" stroke="#6242AD" stroke-width="3" stroke-linecap="round" opacity="0.35"/>
+                            <path d="M254 44 L258 54 L268 58 L258 62 L254 72 L250 62 L240 58 L250 54 Z" fill="#FFCD45"/>
+                            <circle cx="72" cy="196" r="6" fill="#BEA4FF"/>
+                            <circle cx="284" cy="122" r="5" fill="#FF95AF"/>
+                        </svg>
+                        <img src="/portal/img/d/hsp.svg" alt="" class="hsp-stage-char" width="178" height="164" decoding="async">
+                    </div>
+                    <div class="hsp-stage-pills">
+                        <span class="hsp-stage-pill">🔊 소리</span>
+                        <span class="hsp-stage-pill">☀️ 빛</span>
+                        <span class="hsp-stage-pill">🫧 촉감</span>
+                        <span class="hsp-stage-pill">💭 감정·분위기</span>
+                    </div>
+                </div>
             </div>
 
-            <details class="about-test-section" open>
+            <details class="about-test-section">
                 <summary data-i18n="guide.summaryTitle">About the HSP Self-Assessment &amp; Sensory Sensitivity</summary>
                 <div class="about-test-body">
                     <p data-i18n="guide.introP1">This activity presents staged, imagined prompts in five categories. Your summary reflects where you chose to stop in this session; it is not a validated questionnaire, diagnosis, percentile, or estimate of how you compare with other people.</p>
@@ -341,38 +372,47 @@
                 <div class="cat-progress" id="cat-progress">1 / 5</div>
             </div>
 
-            <!-- Intensity Meter -->
-            <div class="intensity-meter">
-                <div class="meter-ring">
-                    <div class="meter-fill" id="meter-fill"></div>
-                    <div class="meter-inner">
-                        <span class="meter-level" id="meter-level">1</span>
-                        <span class="meter-label" id="meter-label">Mild</span>
+            <!-- Focused Option D Test Card -->
+            <div class="hsp-test-card">
+                <div class="hsp-test-companion">
+                    <img src="/portal/img/d/hsp.svg" alt="" class="hsp-companion-avatar" width="58" height="54" decoding="async">
+                    <!-- Intensity Meter -->
+                    <div class="intensity-meter">
+                        <div class="meter-ring">
+                            <div class="meter-fill" id="meter-fill"></div>
+                            <div class="meter-inner">
+                                <span class="meter-level" id="meter-level">1</span>
+                                <span class="meter-label" id="meter-label">Mild</span>
+                            </div>
+                        </div>
+                        <div class="level-dots" id="level-dots">
+                            <span class="dot active current"></span>
+                            <span class="dot"></span>
+                            <span class="dot"></span>
+                            <span class="dot"></span>
+                        </div>
                     </div>
                 </div>
-                <div class="level-dots" id="level-dots">
-                    <span class="dot active current"></span>
-                    <span class="dot"></span>
-                    <span class="dot"></span>
-                    <span class="dot"></span>
+
+                <!-- Stimulus Card -->
+                <div class="stimulus-card" id="stimulus-card">
+                    <h3 class="stim-title" id="stim-title"></h3>
+                    <p class="stim-desc" id="stim-desc"></p>
                 </div>
-            </div>
 
-            <!-- Stimulus Card -->
-            <div class="stimulus-card" id="stimulus-card">
-                <h3 class="stim-title" id="stim-title"></h3>
-                <p class="stim-desc" id="stim-desc"></p>
-            </div>
-
-            <!-- Choice Buttons -->
-            <div class="choice-buttons">
-                <button class="choice-btn choice-handle" id="btn-handle" data-i18n="test.canHandle">✓ I Can Handle This</button>
-                <button class="choice-btn choice-limit" id="btn-limit" data-i18n="test.myLimit">✗ That's My Limit</button>
+                <!-- Choice Buttons -->
+                <div class="choice-buttons">
+                    <button class="choice-btn choice-handle" id="btn-handle" data-i18n="test.canHandle">✓ I Can Handle This</button>
+                    <button class="choice-btn choice-limit" id="btn-limit" data-i18n="test.myLimit">✗ That's My Limit</button>
+                </div>
             </div>
         </div>
 
         <!-- Result Screen -->
         <div id="screen-result" class="screen">
+            <div class="hsp-result-emblem" aria-hidden="true">
+                <img src="/portal/img/d/hsp.svg" alt="" width="68" height="62" decoding="async">
+            </div>
             <h2 class="result-header" id="result-heading" tabindex="-1" data-i18n="result.profileTitle">Your prompt response summary</h2>
             <p class="result-boundary" id="result-boundary" data-i18n="result.boundary">This local summary reflects only the choices you made in these imagined prompts. It is not an HSP determination or a comparison with other people.</p>
 
@@ -494,6 +534,7 @@
           </section>
         </div>
     </main>
+    </div>
 
     <script src="js/i18n.js" defer></script>
     <script src="js/app.js" defer></script>
