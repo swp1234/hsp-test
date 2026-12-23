@@ -142,7 +142,6 @@
         document.documentElement.lang = lang; document.title = text('pageTitle');
         document.querySelectorAll('[data-t]').forEach(function (element) { element.textContent = text(element.dataset.t); });
         document.getElementById('language').value = lang;
-        document.querySelector('link[rel=canonical]').href = 'https://dopabrain.com/hsp-test/map.html' + (lang === 'en' ? '' : '?lang=' + lang);
         document.getElementById('reset-card-link').href = 'reset.html?lang=' + encodeURIComponent(lang) + '&source=sensory_map';
         document.getElementById('hsp-check-link').href = './?lang=' + encodeURIComponent(lang) + '&source=sensory_map';
         renderDomains(); if (state.context) renderResult();

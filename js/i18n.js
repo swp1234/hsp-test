@@ -67,8 +67,6 @@ class I18n {
         const targetHref = this.getSeoHref(updateHistory || currentHasLangParam ? lang : 'x-default');
 
         if (targetHref) {
-            const canonical = document.querySelector('link[rel="canonical"]');
-            if (canonical) canonical.href = targetHref;
 
             const ogUrl = document.querySelector('meta[property="og:url"]');
             if (ogUrl) ogUrl.content = targetHref;
@@ -79,6 +77,7 @@ class I18n {
 
         if (updateHistory && targetHref) {
             const nextUrl = new URL(targetHref);
+                nextUrl.search = lang === 'en' ? '' : `?lang=${lang}`;
             nextUrl.hash = currentUrl.hash;
             if (currentUrl.pathname !== nextUrl.pathname || currentUrl.search !== nextUrl.search || currentUrl.hash !== nextUrl.hash) {
                 window.history.replaceState({}, '', nextUrl.pathname + nextUrl.search + nextUrl.hash);
