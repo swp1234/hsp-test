@@ -16,7 +16,8 @@
     "info3": "स्थानीय परिणाम",
     "disclaimer": "कोई निदान, प्रतिशतक, जनसंख्या तुलना या खाता नहीं।",
     "start": "निजी जाँच शुरू करें",
-    "loading": "लोड हो रहा है..."
+    "loading": "लोड हो रहा है...",
+    "allTools": "सभी टूल ↗"
   },
   "test": {
     "canHandle": "✓ मैं यह सह सकता/सकती हूँ",
@@ -165,7 +166,7 @@
     "sensoryMap": "संवेदी भार मानचित्र"
   },
   "guide": {
-    "summaryTitle": "About the HSP Self-Assessment & Sensory Sensitivity",
+    "summaryTitle": "HSP स्व-आकलन और संवेदी संवेदनशीलता के बारे में",
     "introP1": "This activity presents staged, imagined prompts in five categories. Your summary reflects where you chose to stop in this session; it is not a validated questionnaire, diagnosis, percentile, or estimate of how you compare with other people.",
     "introNote": "No category choice, score, or result band is sent to analytics. If sensory experiences are severe, sudden, persistent, unusual, or unsafe, seek appropriate professional or urgent help.",
     "methodologyTitle": "Sensory Processing Sensitivity (SPS) Framework",
@@ -204,5 +205,11 @@
     "book2Desc": "जेन ग्रैनमैन और आंद्रे सोलो द्वारा • तेज़ दुनिया में सहानुभूति और गहरी सोच को शक्ति में बदलें।",
     "readPill": "संसाधन देखें ↗",
     "disclosure": "संपादकीय नोट: नैदानिक ​​प्रासंगिकता के आधार पर क्यूरेट किया गया। लिंक स्वतंत्र शोध का समर्थन करते हैं।"
+  },
+  "bridge": {
+    "badge": "225 मुफ़्त वेलनेस लैब",
+    "cta": "मुफ़्त लैब खोलें →",
+    "title": "10 मिनट का शांत संवेदी कोना बनाएँ",
+    "desc": "हल्की गर्म रोशनी वाले विश्राम प्लानर से संवेदी बोझ कम करें और ब्राउज़र में ही चलने वाली सभी 225 लैब देखें।"
   }
 }

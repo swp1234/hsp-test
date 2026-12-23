@@ -16,7 +16,8 @@
     "info3": "Hasil Lokal",
     "disclaimer": "Tanpa diagnosis, persentil, perbandingan populasi, atau akun.",
     "start": "Mulai cek privat",
-    "loading": "Memuat..."
+    "loading": "Memuat...",
+    "allTools": "Semua ↗"
   },
   "test": {
     "canHandle": "✓ Aku Masih Kuat",
@@ -165,7 +166,7 @@
     "sensoryMap": "Peta Beban Sensorik"
   },
   "guide": {
-    "summaryTitle": "About the HSP Self-Assessment & Sensory Sensitivity",
+    "summaryTitle": "Tentang penilaian mandiri HSP & kepekaan sensorik",
     "introP1": "This activity presents staged, imagined prompts in five categories. Your summary reflects where you chose to stop in this session; it is not a validated questionnaire, diagnosis, percentile, or estimate of how you compare with other people.",
     "introNote": "No category choice, score, or result band is sent to analytics. If sensory experiences are severe, sudden, persistent, unusual, or unsafe, seek appropriate professional or urgent help.",
     "methodologyTitle": "Sensory Processing Sensitivity (SPS) Framework",
@@ -204,5 +205,11 @@
     "book2Desc": "Oleh Jenn Granneman & Andre Sólo • Mengembangkan empati dan intuisi dalam dunia yang serba cepat.",
     "readPill": "Lihat Sumber ↗",
     "disclosure": "Catatan editorial: Dikurasi berdasarkan relevansi klinis. Tautan mendukung penelitian independen."
+  },
+  "bridge": {
+    "badge": "225 LAB WELLNESS GRATIS",
+    "cta": "Buka Lab Gratis →",
+    "title": "Rancang sudut tenang sensorik 10 menit",
+    "desc": "Redakan beban sensorik dengan rencana istirahat bercahaya hangat dan jelajahi 225 lab di browser."
   }
 }

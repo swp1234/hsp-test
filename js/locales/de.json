@@ -16,7 +16,8 @@
     "info3": "Lokales Ergebnis",
     "disclaimer": "Keine Diagnose, Perzentile, Bevölkerungsvergleiche oder Anmeldung.",
     "start": "Private Reflexion starten",
-    "loading": "Wird geladen..."
+    "loading": "Wird geladen...",
+    "allTools": "Alle Tools ↗"
   },
   "test": {
     "canHandle": "✓ Das halte ich aus",
@@ -165,7 +166,7 @@
     "sensoryMap": "Sinnesüberlastungs-Karte"
   },
   "guide": {
-    "summaryTitle": "About the HSP Self-Assessment & Sensory Sensitivity",
+    "summaryTitle": "Über die HSP-Selbsteinschätzung und sensorische Sensibilität",
     "introP1": "This activity presents staged, imagined prompts in five categories. Your summary reflects where you chose to stop in this session; it is not a validated questionnaire, diagnosis, percentile, or estimate of how you compare with other people.",
     "introNote": "Weder Kategorieauswahl noch Punktwerte oder Ergebnisbereiche werden an Analysen übermittelt. Bei akuten, anhaltenden oder belastenden sensorischen Beschwerden wenden Sie sich bitte an eine Fachkraft.",
     "methodologyTitle": "Das Modell der sensorischen Verarbeitungssensibilität (SPS)",
@@ -204,5 +205,11 @@
     "book2Desc": "Von Jenn Granneman & Andre Sólo • Empathie und Tiefenverarbeitung in einer lauten Welt nutzen.",
     "readPill": "Ressource ansehen ↗",
     "disclosure": "Redaktioneller Hinweis: Auf Basis klinischer Relevanz ausgewählt. Links unterstützen unabhängige Forschung."
+  },
+  "bridge": {
+    "badge": "225 GRATIS WELLNESS-LABS",
+    "cta": "Gratis-Lab öffnen →",
+    "title": "Eine ruhige Ecke in 10 Minuten gestalten",
+    "desc": "Senken Sie die Reizlast mit einem Ruheplan bei warmem Licht und entdecken Sie alle 225 Labs im Browser."
   }
 }

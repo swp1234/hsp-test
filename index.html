@@ -221,7 +221,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/hsp-d.css?v=20261218">
+    <link rel="stylesheet" href="css/hsp-d.css?v=20261223">
     <link rel="stylesheet" href="/portal/css/blog-monetization.css">
 </head>
 <body>
@@ -260,7 +260,7 @@
                     </div>
                 </div>
                 <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle theme">🌙</button>
-                <a href="/portal/" class="hsp-all-link">전체 도구 ↗</a>
+                <a href="/portal/" class="hsp-all-link" data-i18n="app.allTools">All tools ↗</a>
             </div>
         </header>
 
@@ -298,10 +298,10 @@
                         <img src="/portal/img/d/hsp.svg" alt="" class="hsp-stage-char" width="178" height="164" decoding="async">
                     </div>
                     <div class="hsp-stage-pills">
-                        <span class="hsp-stage-pill">🔊 소리</span>
-                        <span class="hsp-stage-pill">☀️ 빛</span>
-                        <span class="hsp-stage-pill">🫧 촉감</span>
-                        <span class="hsp-stage-pill">💭 감정·분위기</span>
+                        <span class="hsp-stage-pill">🔊 <span data-i18n="categories.sound.name">Sound</span></span>
+                        <span class="hsp-stage-pill">☀️ <span data-i18n="categories.visual.name">Light &amp; Visual</span></span>
+                        <span class="hsp-stage-pill">🫧 <span data-i18n="categories.touch.name">Touch &amp; Texture</span></span>
+                        <span class="hsp-stage-pill">💭 <span data-i18n="categories.emotion.name">Emotion</span></span>
                     </div>
                 </div>
             </div>
@@ -526,11 +526,11 @@
         <div style="max-width:760px;margin:20px auto;padding:0 16px;box-sizing:border-box;">
           <section class="bm-tool-bridge" data-bm-tool-bridge="1" data-bm-bridge-kind="wellness" data-tool-slug="overstimulation-quiet-corner-plan" aria-label="225 Free Wellness Labs Bridge">
             <div class="bm-tool-bridge-copy">
-              <span class="bm-tool-bridge-badge">225 FREE WELLNESS LABS</span>
-              <h3>Design a 10-Minute Sensory Quiet Corner</h3>
-              <p>Calm high sensory load with our 2700K decompression planner + explore all 225 browser-local Wellness Labs.</p>
+              <span class="bm-tool-bridge-badge" data-i18n="bridge.badge">225 FREE WELLNESS LABS</span>
+              <h3 data-i18n="bridge.title">Design a 10-Minute Sensory Quiet Corner</h3>
+              <p data-i18n="bridge.desc">Calm high sensory load with our 2700K decompression planner + explore all 225 browser-local Wellness Labs.</p>
             </div>
-            <a class="bm-tool-bridge-cta" href="/portal/tools/overstimulation-quiet-corner-plan.html?source=app_hsp_test_bridge" data-preserve-lang="1">Open Free Lab →</a>
+            <a class="bm-tool-bridge-cta" href="/portal/tools/overstimulation-quiet-corner-plan.html?source=app_hsp_test_bridge" data-preserve-lang="1" data-i18n="bridge.cta">Open Free Lab →</a>
           </section>
         </div>
     </main>

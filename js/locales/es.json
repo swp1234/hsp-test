@@ -16,7 +16,8 @@
     "info3": "Resultado Local",
     "disclaimer": "Sin diagnóstico, percentil, comparación poblacional ni cuenta.",
     "start": "Iniciar chequeo privado",
-    "loading": "Cargando..."
+    "loading": "Cargando...",
+    "allTools": "Ver todo ↗"
   },
   "test": {
     "canHandle": "✓ Puedo con esto",
@@ -165,7 +166,7 @@
     "sensoryMap": "Mapa de Carga Sensorial"
   },
   "guide": {
-    "summaryTitle": "About the HSP Self-Assessment & Sensory Sensitivity",
+    "summaryTitle": "Sobre la autoevaluación HSP y la sensibilidad sensorial",
     "introP1": "This activity presents staged, imagined prompts in five categories. Your summary reflects where you chose to stop in this session; it is not a validated questionnaire, diagnosis, percentile, or estimate of how you compare with other people.",
     "introNote": "No se envía ninguna selección, puntuación ni resultado a sistemas de análisis. Si experimentas malestar sensorial severo, persistente o inusual, busca atención profesional adecuada.",
     "methodologyTitle": "Marco de Sensibilidad del Procesamiento Sensorial (SPS)",
@@ -204,5 +205,11 @@
     "book2Desc": "Por Jenn Granneman y Andre Sólo • Abrazar la empatía y el procesamiento profundo en un mundo acelerado.",
     "readPill": "Ver recurso ↗",
     "disclosure": "Nota editorial: Seleccionado según relevancia clínica. Los enlaces apoyan la investigación independiente."
+  },
+  "bridge": {
+    "badge": "225 LABOS DE BIENESTAR GRATIS",
+    "cta": "Abrir Labo Gratis →",
+    "title": "Diseña un rincón tranquilo de 10 minutos",
+    "desc": "Reduce la carga sensorial con un plan de descanso con luz cálida y explora los 225 laboratorios de tu navegador."
   }
 }

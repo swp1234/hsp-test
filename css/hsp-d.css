@@ -1017,3 +1017,12 @@ html[data-dopabrain-theme="d"] #screen-result .btn-retake {
         grid-template-columns: 1fr !important;
     }
 }
+
+/* Phones: keep the start button inside the first screen */
+@media (max-width: 600px) {
+    .hsp-intro-hero { gap: 16px; padding-top: 0; }
+    .hsp-intro-stage { padding: 12px; }
+    .hsp-stage-scene { max-width: 176px; }
+    .hsp-stage-char { width: 100px; height: 92px; }
+    .hsp-stage-pills { display: none; }
+}

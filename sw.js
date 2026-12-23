@@ -1,4 +1,4 @@
-const CACHE_NAME = 'hsp-test-v13-option-d';
+const CACHE_NAME = 'hsp-test-v14-option-d';
 const STATIC_ASSETS = [
     './',
     './index.html',

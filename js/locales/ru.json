@@ -16,7 +16,8 @@
     "info3": "Локальный итог",
     "disclaimer": "Без диагноза, процентиля, сравнения с населением или аккаунта.",
     "start": "Начать личную проверку",
-    "loading": "Загрузка..."
+    "loading": "Загрузка...",
+    "allTools": "Все ↗"
   },
   "test": {
     "canHandle": "✓ Я справлюсь",
@@ -165,7 +166,7 @@
     "sensoryMap": "Карта сенсорной нагрузки"
   },
   "guide": {
-    "summaryTitle": "About the HSP Self-Assessment & Sensory Sensitivity",
+    "summaryTitle": "О самопроверке HSP и сенсорной чувствительности",
     "introP1": "This activity presents staged, imagined prompts in five categories. Your summary reflects where you chose to stop in this session; it is not a validated questionnaire, diagnosis, percentile, or estimate of how you compare with other people.",
     "introNote": "No category choice, score, or result band is sent to analytics. If sensory experiences are severe, sudden, persistent, unusual, or unsafe, seek appropriate professional or urgent help.",
     "methodologyTitle": "Sensory Processing Sensitivity (SPS) Framework",
@@ -204,5 +205,11 @@
     "book2Desc": "Дженн Граннеман и Андре Соло • Как превратить эмпатию и интуицию в силу в шумном мире.",
     "readPill": "Подробнее ↗",
     "disclosure": "Примечание редакции: отобрано по научной значимости. Ссылки поддерживают независимые исследования."
+  },
+  "bridge": {
+    "badge": "225 БЕСПЛАТНЫХ ПРАКТИК",
+    "cta": "Открыть практику →",
+    "title": "Создайте тихий уголок на 10 минут",
+    "desc": "Снизьте сенсорную нагрузку с планом отдыха при тёплом свете и посмотрите все 225 практик в браузере."
   }
 }

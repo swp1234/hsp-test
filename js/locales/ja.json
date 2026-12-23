@@ -16,7 +16,8 @@
     "info3": "端末内の結果",
     "disclaimer": "診断・百分位・集団比較・アカウントはありません。",
     "start": "非公開チェックを開始",
-    "loading": "読み込み中..."
+    "loading": "読み込み中...",
+    "allTools": "一覧 ↗"
   },
   "test": {
     "canHandle": "✓ まだ大丈夫",
@@ -165,32 +166,32 @@
     "sensoryMap": "感覚負荷マップ"
   },
   "guide": {
-    "summaryTitle": "About the HSP Self-Assessment & Sensory Sensitivity",
-    "introP1": "This activity presents staged, imagined prompts in five categories. Your summary reflects where you chose to stop in this session; it is not a validated questionnaire, diagnosis, percentile, or estimate of how you compare with other people.",
-    "introNote": "No category choice, score, or result band is sent to analytics. If sensory experiences are severe, sudden, persistent, unusual, or unsafe, seek appropriate professional or urgent help.",
-    "methodologyTitle": "Sensory Processing Sensitivity (SPS) Framework",
-    "methodologyDesc": "Sensory-Processing Sensitivity (SPS) is an innate behavioral trait characterized by greater depth of information processing, increased emotional reactivity, high sensory awareness, and ease of overstimulation (the DOES model: Depth of processing, Overstimulation, Emotional reactivity/empathy, Sensing subtleties). This self-reflection explores sensory tolerance across 5 common domains: Auditory, Visual, Tactile, Emotional, and Social load.",
-    "bandsTitle": "Understanding Sensory Processing Bands",
-    "bandLowTitle": "Moderate / Low Sensitivity:",
-    "bandLowDesc": "Higher sensory tolerance threshold. Able to filter background distractions and bustling environments with lower autonomic fatigue.",
-    "bandMediumTitle": "Medium Sensitivity:",
-    "bandMediumDesc": "Balanced sensory reception. Functions well in typical environments, but benefits from intentional quiet zones during intense visual or emotional stimuli.",
-    "bandHighTitle": "High Sensory Sensitivity:",
-    "bandHighDesc": "Heightened nervous system responsiveness. Deeply attuned to subtle environmental shifts, with an earlier threshold for sensory saturation and overload.",
-    "faqTitle": "Frequently Asked Questions",
-    "faq1Q": "Q: What is a Highly Sensitive Person (HSP)?",
-    "faq1A": "A: An individual possessing the trait of Sensory-Processing Sensitivity (SPS), estimated in research to represent roughly 15–20% of the population across many animal species.",
-    "faq2Q": "Q: Is being an HSP a medical disorder or diagnosis?",
-    "faq2A": "A: No. It is a normal personality and neurobiological variation, not a medical condition, pathology, or disorder listed in the DSM or ICD.",
-    "faq3Q": "Q: How does sensory overload affect daily focus?",
-    "faq3A": "A: Prolonged exposure to intense stimuli (loud noises, fluorescent lighting, emotional conflict) taxes working memory and energy reserves, necessitating quiet downtime to recalibrate.",
-    "faq4Q": "Q: How can I quickly decompress when overwhelmed?",
-    "faq4A": "A: Use our 5-minute sensory reset card, step into a dimly lit quiet space, put on noise-canceling headphones, and practice slow diaphragmatic breathing.",
-    "faq5Q": "Q: Are my responses stored or tracked?",
-    "faq5A": "A: No. All answers are processed exclusively in your local browser runtime. Zero responses, sensory limits, or personal identifiers are stored or transmitted.",
-    "referencesTitle": "References & Scientific Research",
-    "reviewDate": "Editorial Review: October 2026",
-    "reviewTeam": "DopaBrain Behavioral Science & Health Team"
+    "summaryTitle": "HSPセルフチェックと感覚の敏感さについて",
+    "introP1": "このチェックでは、5つのカテゴリーの想像上の場面を段階的に示します。結果は、今回どこで止めたかをまとめたものです。検証済みの質問票や診断、順位、他の人との比較ではありません。",
+    "introNote": "選んだカテゴリー、スコア、結果の区分がアクセス解析に送られることはありません。感覚の症状が強い、急に現れた、長く続く、いつもと違う、危険を感じるといった場合は、専門機関や緊急窓口に相談してください。",
+    "methodologyTitle": "感覚処理感受性（SPS）の枠組み",
+    "methodologyDesc": "感覚処理感受性（SPS）は、情報を深く処理する、感情が動きやすい、感覚の変化に気づきやすい、刺激を受けすぎやすいといった特徴をもつ生まれつきの気質です（DOESモデル：処理の深さ、過剰刺激、感情反応・共感、ささいな刺激への気づき）。この振り返りでは、音、光・視覚、触覚、感情、人との関わりの5領域で、どこまでが心地よいかを見ていきます。",
+    "bandsTitle": "結果区分の見方",
+    "bandLowTitle": "敏感さ 低め〜標準：",
+    "bandLowDesc": "刺激を受け止められる幅が広めです。周囲の雑音やにぎやかな場所でも、比較的疲れにくい傾向です。",
+    "bandMediumTitle": "敏感さ 中程度：",
+    "bandMediumDesc": "バランスの取れた受け止め方です。普段の環境では問題なく過ごせますが、強い視覚刺激や感情的な場面では静かな時間が役立ちます。",
+    "bandHighTitle": "敏感さ 高め：",
+    "bandHighDesc": "刺激に反応しやすく、環境の小さな変化にもよく気づきます。そのぶん、刺激が多すぎると感じるのも早めです。",
+    "faqTitle": "よくある質問",
+    "faq1Q": "Q：HSP（とても敏感な人）とは何ですか？",
+    "faq1A": "A：感覚処理感受性（SPS）という気質が高い人のことです。研究では人口の約15〜20％と推定され、多くの動物でも同様の気質が報告されています。",
+    "faq2Q": "Q：HSPは病気や診断名ですか？",
+    "faq2A": "A：いいえ。性格や神経の働きに見られる自然な個人差で、DSMやICDに記載された病気や障害ではありません。",
+    "faq3Q": "Q：感覚の過負荷は集中力にどう影響しますか？",
+    "faq3A": "A：大きな音、蛍光灯、感情的な対立などの強い刺激が続くと、作業記憶と気力を消耗します。回復には静かな時間が必要です。",
+    "faq4Q": "Q：いっぱいいっぱいのとき、すぐ落ち着くには？",
+    "faq4A": "A：5分間の感覚リセットカードを使う、薄暗い静かな場所に移る、ノイズキャンセリングヘッドホンをつける、ゆっくり腹式呼吸をするといった方法があります。",
+    "faq5Q": "Q：回答は保存・追跡されますか？",
+    "faq5A": "A：いいえ。回答はすべてお使いのブラウザ内だけで処理されます。回答、感覚の限界、個人を特定する情報が保存・送信されることはありません。",
+    "referencesTitle": "参考文献・研究",
+    "reviewDate": "編集確認：2026年10月",
+    "reviewTeam": "DopaBrain 編集"
   },
   "button": {
     "storyCard": "✨ 感覚プロファイルカードを保存"
@@ -204,5 +205,11 @@
     "book2Desc": "ジェン・グラネマン＆アンドレ・ソロ 著 • 慌ただしい現代で共感力と深い思考を強みに変えるガイド。",
     "readPill": "詳細を見る ↗",
     "disclosure": "編集注記: 学術的妥当性に基づき選定されています。リンク経由の閲覧は独立した研究活動を支援します。"
+  },
+  "bridge": {
+    "badge": "無料225ウェルネスラボ",
+    "cta": "無料ラボを開く →",
+    "title": "10分でつくる感覚の休憩スペース",
+    "desc": "暖色の明かりを使う休憩プランナーで感覚の負荷を和らげ、ブラウザ内で動く225のラボもご覧ください。"
   }
 }

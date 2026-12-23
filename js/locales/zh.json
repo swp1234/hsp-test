@@ -16,7 +16,8 @@
     "info3": "本地结果",
     "disclaimer": "无诊断、百分位、人群比较或账号。",
     "start": "开始私密检查",
-    "loading": "加载中..."
+    "loading": "加载中...",
+    "allTools": "全部工具 ↗"
   },
   "test": {
     "canHandle": "✓ 我能承受",
@@ -165,7 +166,7 @@
     "sensoryMap": "感官负荷地图"
   },
   "guide": {
-    "summaryTitle": "About the HSP Self-Assessment & Sensory Sensitivity",
+    "summaryTitle": "关于HSP自我测评与感官敏感度",
     "introP1": "This activity presents staged, imagined prompts in five categories. Your summary reflects where you chose to stop in this session; it is not a validated questionnaire, diagnosis, percentile, or estimate of how you compare with other people.",
     "introNote": "No category choice, score, or result band is sent to analytics. If sensory experiences are severe, sudden, persistent, unusual, or unsafe, seek appropriate professional or urgent help.",
     "methodologyTitle": "Sensory Processing Sensitivity (SPS) Framework",
@@ -204,5 +205,11 @@
     "book2Desc": "珍·格兰曼 & 安德烈·索洛 著 • 在快节奏世界中将共情力与深层思考转化为天赋。",
     "readPill": "查看详情 ↗",
     "disclosure": "编辑注记：基于学术相关性精选。链接支持独立研究与内容建设。"
+  },
+  "bridge": {
+    "badge": "225个免费心理实验室",
+    "cta": "打开免费工具 →",
+    "title": "打造10分钟感官安静角",
+    "desc": "用暖光放松计划减轻感官负荷，并浏览全部225个仅在浏览器本地运行的工具。"
   }
 }
