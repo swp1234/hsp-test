@@ -564,3 +564,5 @@ button, a[href], [role="button"] { min-width: 44px; min-height: 44px; display: i
     .choice-btn { font-size: 13px; padding: 14px 8px; min-height: 48px; }
     .related-grid { grid-template-columns: 1fr; }
 }
+
+.about-source-link { display: inline-flex; align-items: center; min-height: 44px; color: inherit; text-decoration: underline; overflow-wrap: anywhere; }

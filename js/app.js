@@ -631,7 +631,7 @@
 
         ctx.fillStyle = '#c084fc';
         ctx.font = '700 24px ' + STORY_CARD_FONT;
-        ctx.fillText(t('result.overallLevel') || 'Prompts Continued', cx, cy + 62);
+        ctx.fillText(t('result.overallLevel') || 'Scenes not continued', cx, cy + 62);
 
         // Section Title: Category Breakdown
         ctx.textAlign = 'left';
