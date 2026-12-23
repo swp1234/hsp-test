@@ -862,7 +862,7 @@
     function getCuratedHref(key, lang) {
         const asins = {
             hsp: '0553062182',
-            sensitive: '059323524X'
+            sensitive: '0593235010'
         };
         const koQueries = {
             hsp: '타인보다 민감한 사람 일레인 아론',
