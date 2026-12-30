@@ -331,3 +331,17 @@ footer a {
     .step-copy, .result-card h2 { color: #111; }
     .reset-step { background: #fff; border-color: #bbb; break-inside: avoid; }
 }
+
+/* These pages were drawn for a dark page. On the light theme the pale texts and dark boxes need their own colours. */
+@media screen {
+    html[data-dopabrain-theme="d"] .privacy-chip,
+    html[data-dopabrain-theme="d"] .secondary-button,
+    html[data-dopabrain-theme="d"] .secondary-link,
+    html[data-dopabrain-theme="d"] .next-lab-title { color: var(--t-accent-ink); }
+    html[data-dopabrain-theme="d"] #timer-display,
+    html[data-dopabrain-theme="d"] .step-time { color: var(--t-ok); }
+    html[data-dopabrain-theme="d"] .status { color: var(--t-ok) !important; }
+    html[data-dopabrain-theme="d"] .timer,
+    html[data-dopabrain-theme="d"] .reset-step,
+    html[data-dopabrain-theme="d"] .next-lab-link { background: var(--t-raised); border-color: var(--t-line); }
+}
