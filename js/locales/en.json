@@ -1,21 +1,21 @@
 {
   "meta": {
-    "title": "HSP Sensory Preferences Check - Private Self-Reflection",
-    "description": "Reflect on five imagined sensory prompt categories and choose a practical next step. This HSP-themed check is not a diagnosis or validated scale."
+    "title": "HSP Test - Free Highly Sensitive Person Self-Assessment Online",
+    "description": "HSP Test: Sound, light, touch, emotion or people: which one wears you out first? Find out with 20 imagined scenes. This is not a medical diagnosis or a validated HSP scale."
   },
   "a11y": {
     "skip": "Skip to main content"
   },
   "app": {
-    "h1": "HSP Sensory Preferences Check",
-    "subtitle": "Private self-reflection · not a diagnosis",
-    "heroDesc": "Choose where you would stop in five imagined sensory categories. The summary describes only these choices and does not determine whether you are an HSP.",
-    "badge": "5 imagined prompt categories",
-    "info1": "5 Categories",
-    "info2": "~3 Min",
-    "info3": "Local Result",
-    "disclaimer": "No diagnosis, percentile, population comparison, or account.",
-    "start": "Start private check",
+    "h1": "HSP Test - Highly Sensitive Person Self-Assessment",
+    "subtitle": "What wears you out first?",
+    "heroDesc": "Read scenes that get more intense and stop where it feels like too much. You will see which sense tires first and one thing to try today.",
+    "badge": "Highly sensitive person self-check",
+    "info1": "5 senses",
+    "info2": "About 3 min",
+    "info3": "No sign-up",
+    "disclaimer": "For fun and self-reflection, not a diagnosis. Your answers are not sent anywhere.",
+    "start": "Start the test",
     "loading": "Loading...",
     "allTools": "All tools ↗"
   },
@@ -135,9 +135,9 @@
     "profileTitle": "Your prompt response summary",
     "radarTitle": "Review choices by prompt category",
     "overallLevel": "Scenes not continued",
-    "boundary": "This local summary reflects only your choices in these imagined prompts. It is not an HSP determination or a comparison with other people.",
-    "retake": "Repeat private check",
-    "moreTests": "Optional: explore other activities",
+    "boundary": "This result shows only what you chose in imagined scenes. It does not decide whether you are an HSP or compare you with other people.",
+    "retake": "Try again",
+    "moreTests": "What to try next",
     "recommendedNext": "Recommended Next Step"
   },
   "related": {
@@ -167,7 +167,7 @@
     "introP1": "You read imagined scenes in five categories and stop where you reach your limit. The result describes only those choices. It is not a validated questionnaire or a diagnosis, and it does not compare you with other people.",
     "introNote": "Your choices and score are not sent to analytics. If sensory experiences are severe, sudden, persistent or unsafe, seek professional or urgent help.",
     "methodologyTitle": "How the result is calculated",
-    "methodologyDesc": "There are five categories: sound, light, touch, emotion and social. Each has four scenes that get more intense, 20 in all. The percentage is the share of scenes you did not continue through, including the one where you stopped. If you continue through everything, the result is 0%. A higher number means you stopped earlier.",
+    "methodologyDesc": "There are five categories: sound, light, touch, emotion and social. Each has four scenes that get more intense, 20 in all. The result names the category where you stopped earliest. The filled dots show how many scenes you said you could handle in each category.",
     "bandsTitle": "What research says about sensitivity groups",
     "bandsNote": "These figures come from a 2018 study of 906 adults who completed the Highly Sensitive Person (HSP) Scale. This check uses different questions, so it cannot tell you which group you belong to.",
     "bandLowTitle": "Low sensitivity, 29%:",
@@ -192,16 +192,53 @@
     "reviewTeam": "DopaBrain editorial"
   },
   "button": {
-    "storyCard": "✨ Save Sensory Profile Card"
+    "storyCard": "Save result image"
   },
   "curated": {
-    "badge": "EVIDENCE-BASED READING",
-    "title": "Curated Sensory Sensitivity Literature",
+    "badge": "FURTHER READING",
+    "title": "Books about sensitivity",
     "book1Title": "The Highly Sensitive Person: How to Thrive",
     "book1Desc": "By Elaine N. Aron, Ph.D. • The foundational work on sensory processing sensitivity.",
     "book2Title": "Sensitive: The Hidden Power of the Highly Sensitive Person",
     "book2Desc": "By Jenn Granneman & Andre Sólo • Embracing empathy, intuition, and deep processing in a fast world.",
     "readPill": "View Resource ↗",
     "disclosure": "Affiliate disclosure: As an Amazon Associate, DopaBrain earns from qualifying purchases, at no extra cost to you."
+  },
+  "verdict": {
+    "lead": {
+      "sound": "Sound wore you out first",
+      "visual": "Light and screens wore you out first",
+      "touch": "Touch wore you out first",
+      "emotion": "Other people's feelings wore you out first",
+      "social": "Busy social settings wore you out first",
+      "two": "Two things wore you out first: {a}, {b}",
+      "many": "Several senses wore you out about equally",
+      "none": "You went through every scene"
+    },
+    "count": "You said you could handle {n} of the 20 scenes.",
+    "stop": "Stopped at “{s}”",
+    "all": "Fine to the end",
+    "whenTitle": "When you may notice it",
+    "tryTitle": "Try this",
+    "when": {
+      "sound": "Your focus may slip quickly in places where several sounds overlap.",
+      "visual": "Your eyes and head may tire first under bright lights or in front of flashing screens.",
+      "touch": "A clothing tag or rough fabric may bother you all day.",
+      "emotion": "A sad story or a friend's hard phone call may weigh on you long after it ends.",
+      "social": "Even after a gathering you enjoyed, you may want time alone.",
+      "many": "Several inputs at once may be harder than any single one.",
+      "none": "You did not stop even at the intense scenes. Your answers may differ on a tired day."
+    },
+    "try": {
+      "sound": "Keep earplugs or headphones in your bag, and leave ten quiet minutes after a noisy plan.",
+      "visual": "Turn the lights down one step and lower your screen brightness. A seat facing a wall or window helps too.",
+      "touch": "Cut out tags and pick one comfortable outfit to fall back on. Wear new clothes at home for an hour first.",
+      "emotion": "After a call or the news, take a short walk and note which feelings are yours and which are theirs.",
+      "social": "Decide when you will leave before you go, and keep the next morning free.",
+      "many": "Where you are now, turn down just one thing first: sound, light or people.",
+      "none": "Take the test again when you are worn out and see whether you stop somewhere else."
+    },
+    "saved": "Saved",
+    "share": "What wears you out first? HSP Test"
   }
 }

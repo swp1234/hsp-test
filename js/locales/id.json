@@ -1,21 +1,21 @@
 {
   "meta": {
-    "title": "Cek preferensi sensorik HSP - refleksi privat",
-    "description": "Renungkan lima kategori sensorik yang dibayangkan dan pilih langkah praktis berikutnya. Ini bukan diagnosis atau skala tervalidasi."
+    "title": "Tes HSP - Apakah Kamu Orang Sangat Sensitif? Gratis",
+    "description": "Tes HSP: Suara, cahaya, sentuhan, emosi, atau orang: mana yang lebih dulu membuatmu lelah? Cari tahu lewat 20 adegan bayangan. Ini bukan diagnosis medis atau skala HSP yang tervalidasi."
   },
   "a11y": {
     "skip": "Langsung ke konten utama"
   },
   "app": {
-    "h1": "Cek preferensi sensorik HSP",
-    "subtitle": "Refleksi privat · bukan diagnosis",
-    "heroDesc": "Pilih titik berhenti dalam lima kategori sensorik yang dibayangkan. Ringkasan hanya menjelaskan pilihan ini dan tidak menentukan status HSP.",
-    "badge": "5 kategori bayangan",
-    "info1": "5 Kategori",
-    "info2": "~3 Menit",
-    "info3": "Hasil Lokal",
-    "disclaimer": "Tanpa diagnosis, persentil, perbandingan populasi, atau akun.",
-    "start": "Mulai cek privat",
+    "h1": "Tes HSP - Penilaian Diri Orang Sangat Sensitif",
+    "subtitle": "Apa yang lebih dulu membuatmu lelah?",
+    "heroDesc": "Baca adegan yang makin lama makin kuat, lalu berhenti saat terasa terlalu berat. Kamu akan melihat indra mana yang lelah lebih dulu dan satu hal untuk dicoba hari ini.",
+    "badge": "Cek mandiri orang sangat sensitif",
+    "info1": "5 indra",
+    "info2": "Sekitar 3 menit",
+    "info3": "Tanpa daftar",
+    "disclaimer": "Untuk hiburan dan mengenal diri, bukan diagnosis. Jawabanmu tidak dikirim ke mana pun.",
+    "start": "Mulai tes",
     "loading": "Memuat...",
     "allTools": "Semua ↗"
   },
@@ -135,9 +135,9 @@
     "profileTitle": "Ringkasan responsmu",
     "radarTitle": "Tinjau pilihan per kategori",
     "overallLevel": "Adegan yang tidak dilanjutkan",
-    "boundary": "Ringkasan lokal ini hanya mencerminkan pilihanmu dalam situasi bayangan. Ini tidak menentukan status HSP atau membandingkanmu dengan orang lain.",
-    "retake": "Ulangi cek privat",
-    "moreTests": "Opsional: aktivitas lain",
+    "boundary": "Hasil ini hanya menunjukkan pilihanmu dalam adegan bayangan. Hasil ini tidak menentukan apakah kamu HSP dan tidak membandingkanmu dengan orang lain.",
+    "retake": "Ulangi tes",
+    "moreTests": "Coba berikutnya",
     "recommendedNext": "Langkah Selanjutnya yang Disarankan"
   },
   "share": {
@@ -167,7 +167,7 @@
     "introP1": "Anda membaca adegan bayangan dalam lima kategori dan berhenti saat mencapai batas. Hasilnya hanya menggambarkan pilihan tersebut. Ini bukan kuesioner tervalidasi atau diagnosis, dan tidak membandingkan Anda dengan orang lain.",
     "introNote": "Pilihan dan skor Anda tidak dikirim ke analitik. Jika pengalaman sensorik terasa berat, tiba-tiba, menetap, atau berbahaya, cari bantuan profesional atau darurat.",
     "methodologyTitle": "Cara hasil dihitung",
-    "methodologyDesc": "Ada lima kategori: suara, cahaya, sentuhan, emosi, dan sosial. Masing-masing memiliki empat adegan yang makin intens, total 20. Persentase menunjukkan bagian adegan yang tidak Anda lanjutkan, termasuk adegan tempat Anda berhenti. Jika semuanya dilanjutkan, hasilnya 0%. Angka lebih tinggi berarti Anda berhenti lebih awal.",
+    "methodologyDesc": "Ada lima kategori: suara, cahaya, sentuhan, emosi, dan sosial. Masing-masing memiliki empat adegan yang makin intens, total 20. Hasilnya menyebut kategori tempat kamu paling cepat berhenti. Titik yang terisi menunjukkan berapa adegan yang kamu pilih masih sanggup di tiap kategori.",
     "bandsTitle": "Penelitian tentang kelompok sensitivitas",
     "bandsNote": "Angka ini berasal dari studi tahun 2018 terhadap 906 orang dewasa yang mengisi skala orang sangat sensitif (HSP). Tes ini memakai pertanyaan berbeda, jadi tidak dapat menunjukkan kelompok Anda.",
     "bandLowTitle": "Sensitivitas rendah, 29%:",
@@ -192,16 +192,53 @@
     "reviewTeam": "Redaksi DopaBrain"
   },
   "button": {
-    "storyCard": "✨ Simpan Kartu Profil Sensori"
+    "storyCard": "Simpan gambar hasil"
   },
   "curated": {
-    "badge": "BACAAN BERBASIS BUKTI",
-    "title": "Literatur Pilihan tentang Sensitivitas Sensorik",
+    "badge": "BACAAN LANJUTAN",
+    "title": "Buku tentang kepekaan",
     "book1Title": "The Highly Sensitive Person (Elaine N. Aron)",
     "book1Desc": "Oleh Dr. Elaine N. Aron • Karya dasar tentang sensitivitas pemrosesan sensori.",
     "book2Title": "Sensitive: Kekuatan Tersembunyi Pribadi Sangat Sensitif",
     "book2Desc": "Oleh Jenn Granneman & Andre Sólo • Mengembangkan empati dan intuisi dalam dunia yang serba cepat.",
     "readPill": "Lihat Sumber ↗",
     "disclosure": "Info afiliasi: sebagai Associate Amazon, DopaBrain memperoleh komisi dari pembelian yang memenuhi syarat, tanpa biaya tambahan untuk Anda."
+  },
+  "verdict": {
+    "lead": {
+      "sound": "Suara membuatmu lelah lebih dulu",
+      "visual": "Cahaya dan layar membuatmu lelah lebih dulu",
+      "touch": "Sentuhan membuatmu lelah lebih dulu",
+      "emotion": "Emosi orang lain membuatmu lelah lebih dulu",
+      "social": "Tempat ramai membuatmu lelah lebih dulu",
+      "two": "Dua hal membuatmu lelah lebih dulu: {a}, {b}",
+      "many": "Beberapa hal membuatmu lelah hampir sama",
+      "none": "Kamu melewati semua adegan"
+    },
+    "count": "Dari 20 adegan, {n} kamu pilih masih sanggup.",
+    "stop": "Berhenti di “{s}”",
+    "all": "Aman sampai akhir",
+    "whenTitle": "Kapan kamu bisa merasakannya",
+    "tryTitle": "Coba ini",
+    "when": {
+      "sound": "Di tempat dengan banyak suara sekaligus, fokusmu bisa cepat buyar.",
+      "visual": "Di bawah lampu terang atau di depan layar yang berkedip, mata dan kepalamu bisa lelah lebih dulu.",
+      "touch": "Label baju atau kain kasar bisa mengganggumu seharian.",
+      "emotion": "Cerita sedih atau telepon berat dari teman bisa terasa lama setelah selesai.",
+      "social": "Setelah kumpul yang menyenangkan pun, kamu bisa ingin sendirian.",
+      "many": "Beberapa rangsangan sekaligus bisa lebih berat daripada satu saja.",
+      "none": "Kamu tidak berhenti bahkan di adegan yang kuat. Saat lelah, jawabanmu bisa berbeda."
+    },
+    "try": {
+      "sound": "Simpan penyumbat telinga atau headphone di tas, dan sisakan sepuluh menit tenang setelah acara yang bising.",
+      "visual": "Redupkan lampu satu tingkat dan kurangi kecerahan layar. Duduk menghadap dinding atau jendela juga membantu.",
+      "touch": "Gunting labelnya dan siapkan satu setelan yang nyaman. Pakai baju baru di rumah selama satu jam dulu.",
+      "emotion": "Setelah telepon atau berita, jalan sebentar lalu tulis mana perasaanmu dan mana perasaan mereka.",
+      "social": "Tentukan jam pulang sebelum berangkat, dan kosongkan pagi berikutnya.",
+      "many": "Di tempatmu sekarang, kurangi satu hal dulu: suara, cahaya, atau orang.",
+      "none": "Ulangi tes saat kamu lelah dan lihat apakah titik berhentinya berubah."
+    },
+    "saved": "Tersimpan",
+    "share": "Apa yang lebih dulu membuatmu lelah? Tes HSP"
   }
 }

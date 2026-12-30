@@ -1,21 +1,21 @@
 {
   "meta": {
-    "title": "HSP duyusal tercih kontrolü - özel öz değerlendirme",
-    "description": "Beş hayali duyusal kategori üzerinde düşünün ve pratik bir sonraki adım seçin. Bu bir tanı veya doğrulanmış ölçek değildir."
+    "title": "HSP Testi - Yüksek Hassasiyetli misin? Ücretsiz",
+    "description": "HSP Testi: Ses, ışık, dokunma, duygular ya da insanlar: Sizi önce hangisi yoruyor? 20 hayali sahneyle öğrenin. Bu bir tıbbi tanı veya doğrulanmış bir HSP ölçeği değildir."
   },
   "a11y": {
     "skip": "Ana içeriğe geç"
   },
   "app": {
-    "h1": "HSP duyusal tercih kontrolü",
-    "subtitle": "Özel öz değerlendirme · tanı değildir",
-    "heroDesc": "Beş hayali duyusal kategoride duracağınız noktayı seçin. Özet yalnızca bu seçimleri açıklar ve HSP durumunu belirlemez.",
-    "badge": "5 hayali kategori",
-    "info1": "5 Kategori",
-    "info2": "~3 Dk",
-    "info3": "Yerel Sonuç",
-    "disclaimer": "Tanı, yüzdelik, nüfus karşılaştırması veya hesap yoktur.",
-    "start": "Özel kontrolü başlat",
+    "h1": "HSP Testi - Yüksek Hassasiyetli Kişi Öz Değerlendirme",
+    "subtitle": "Sizi önce ne yoruyor?",
+    "heroDesc": "Giderek yoğunlaşan sahneleri okuyun ve fazla geldiği yerde durun. Önce hangi duyunuzun yorulduğunu ve bugün deneyebileceğiniz bir şeyi görürsünüz.",
+    "badge": "Çok hassas kişiler için öz değerlendirme",
+    "info1": "5 duyu alanı",
+    "info2": "Yaklaşık 3 dk",
+    "info3": "Üyelik yok",
+    "disclaimer": "Eğlence ve kendinizi tanımak içindir, tanı değildir. Yanıtlarınız hiçbir yere gönderilmez.",
+    "start": "Teste başla",
     "loading": "Yükleniyor...",
     "allTools": "Tümü ↗"
   },
@@ -135,9 +135,9 @@
     "profileTitle": "Yanıt özeti",
     "radarTitle": "Seçimleri kategoriye göre incele",
     "overallLevel": "Devam edilmeyen sahneler",
-    "boundary": "Bu yerel özet yalnızca hayali durumlardaki seçimlerinizi yansıtır. HSP durumunu belirlemez ve sizi başkalarıyla karşılaştırmaz.",
-    "retake": "Özel kontrolü tekrarla",
-    "moreTests": "İsteğe bağlı: diğer etkinlikler",
+    "boundary": "Bu sonuç yalnızca hayali sahnelerdeki seçimlerinizi gösterir. HSP olup olmadığınıza karar vermez ve sizi başkalarıyla karşılaştırmaz.",
+    "retake": "Yeniden dene",
+    "moreTests": "Sırada ne var",
     "recommendedNext": "Önerilen Sonraki Adım"
   },
   "share": {
@@ -167,7 +167,7 @@
     "introP1": "Beş kategorideki hayali sahneleri okur ve sınırınıza geldiğinizde durursunuz. Sonuç yalnızca bu seçimleri anlatır. Doğrulanmış bir anket veya tanı değildir ve sizi başkalarıyla karşılaştırmaz.",
     "introNote": "Seçimleriniz ve puanınız analiz araçlarına gönderilmez. Duyusal deneyimler şiddetli, ani, kalıcı veya tehlikeliyse uzmandan ya da acil servisten yardım alın.",
     "methodologyTitle": "Sonuç nasıl hesaplanır",
-    "methodologyDesc": "Beş kategori vardır: ses, ışık, dokunma, duygu ve sosyal ortam. Her birinde giderek yoğunlaşan dört sahne, toplam 20 sahne bulunur. Yüzde, durduğunuz sahne dahil devam etmediğiniz sahnelerin oranıdır. Hepsine devam ederseniz sonuç %0 olur. Sayı büyüdükçe daha erken durduğunuz anlaşılır.",
+    "methodologyDesc": "Beş kategori vardır: ses, ışık, dokunma, duygu ve sosyal ortam. Her birinde giderek yoğunlaşan dört sahne, toplam 20 sahne bulunur. Sonuç, en erken durduğunuz kategoriyi gösterir. Dolu noktalar, o kategoride dayanabileceğinizi seçtiğiniz sahne sayısıdır.",
     "bandsTitle": "Araştırmalarda duyarlılık grupları",
     "bandsNote": "Bu rakamlar, 906 yetişkinin Son Derece Duyarlı Kişi (HSP) Ölçeğini doldurduğu 2018 tarihli bir çalışmadan alınmıştır. Bu test farklı sorular kullandığı için hangi gruba girdiğinizi söyleyemez.",
     "bandLowTitle": "Düşük duyarlılık, %29:",
@@ -192,16 +192,53 @@
     "reviewTeam": "DopaBrain editörlüğü"
   },
   "button": {
-    "storyCard": "✨ Duyusal Profil Kartını Kaydet"
+    "storyCard": "Sonuç görselini kaydet"
   },
   "curated": {
-    "badge": "KANITA DAYALI OKUMA",
-    "title": "Duyusal Hassasiyet Üzerine Seçilmiş Kaynaklar",
+    "badge": "DAHA FAZLA OKUMA",
+    "title": "Hassasiyet üzerine kitaplar",
     "book1Title": "Aşırı Duyarlı İnsan (Elaine N. Aron)",
     "book1Desc": "Dr. Elaine N. Aron • Duyusal işleme hassasiyeti üzerine temel başvuru eseri.",
     "book2Title": "Duyarlı: Aşırı Hassas İnsanların Gizli Gücü",
     "book2Desc": "Jenn Granneman ve Andre Sólo • Hızlı bir dünyada empati, sezgi ve derin işlemeyi güce dönüştürme.",
     "readPill": "Kaynağı İncele ↗",
     "disclosure": "Satış ortaklığı bildirimi: DopaBrain, Amazon İş Ortağı olarak uygun alışverişlerden komisyon kazanır. Size ek maliyeti yoktur."
+  },
+  "verdict": {
+    "lead": {
+      "sound": "Sizi önce ses yordu",
+      "visual": "Sizi önce ışık ve ekranlar yordu",
+      "touch": "Sizi önce dokunma yordu",
+      "emotion": "Sizi önce başkalarının duyguları yordu",
+      "social": "Sizi önce kalabalık ortamlar yordu",
+      "two": "Sizi önce iki şey yordu: {a}, {b}",
+      "many": "Birkaç şey sizi hemen hemen aynı ölçüde yordu",
+      "none": "Bütün sahneleri sonuna kadar geçtiniz"
+    },
+    "count": "20 sahneden {n} tanesine dayanabileceğinizi seçtiniz.",
+    "stop": "Durduğunuz yer: “{s}”",
+    "all": "Sonuna kadar rahat",
+    "whenTitle": "Bunu ne zaman fark edebilirsiniz",
+    "tryTitle": "Bunu deneyin",
+    "when": {
+      "sound": "Birkaç sesin üst üste bindiği yerlerde dikkatiniz çabuk dağılabilir.",
+      "visual": "Parlak ışıkta veya yanıp sönen ekranların önünde önce gözleriniz ve başınız yorulabilir.",
+      "touch": "Bir giysi etiketi veya sert kumaş sizi bütün gün rahatsız edebilir.",
+      "emotion": "Üzücü bir hikâye veya bir arkadaşınızın zor telefonu bittikten sonra da uzun süre ağır gelebilir.",
+      "social": "Keyifli bir buluşmadan sonra bile yalnız kalmak isteyebilirsiniz.",
+      "many": "Tek bir uyarandan çok, birkaçının aynı anda gelmesi zor olabilir.",
+      "none": "Yoğun sahnelerde bile durmadınız. Yorgun bir günde yanıtlarınız değişebilir."
+    },
+    "try": {
+      "sound": "Çantanızda kulak tıkacı veya kulaklık bulundurun, gürültülü bir plandan sonra on sessiz dakika ayırın.",
+      "visual": "Işığı bir kademe kısın ve ekran parlaklığını düşürün. Duvara veya pencereye bakan bir yer de işe yarar.",
+      "touch": "Etiketleri kesin ve rahat bir kıyafeti hazır tutun. Yeni giysileri önce evde bir saat giyin.",
+      "emotion": "Telefondan veya haberlerden sonra biraz yürüyün, hangi duyguların size ait olduğunu yazın.",
+      "social": "Gitmeden önce dönüş saatinizi belirleyin ve ertesi sabahı boş bırakın.",
+      "many": "Bulunduğunuz yerde önce tek bir şeyi azaltın: ses, ışık veya insanlar.",
+      "none": "Testi yorgun olduğunuzda yeniden yapın ve durduğunuz yer değişiyor mu bakın."
+    },
+    "saved": "Kaydedildi",
+    "share": "Sizi önce ne yoruyor? HSP Testi"
   }
 }

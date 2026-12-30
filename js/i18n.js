@@ -22,7 +22,7 @@ class I18n {
 
     async loadTranslations(lang) {
         try {
-            const response = await fetch(`js/locales/${lang}.json`);
+            const response = await fetch(`js/locales/${lang}.json?v=20261230`);
             if (!response.ok) throw new Error('Locale not found');
             this.translations[lang] = await response.json();
             return true;

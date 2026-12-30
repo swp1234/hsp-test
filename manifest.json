@@ -1,7 +1,7 @@
 {
-  "name": "HSP Sensory Preferences Check",
-  "short_name": "Sensory Check",
-  "description": "A private, non-diagnostic reflection using five categories of imagined sensory prompts.",
+  "name": "HSP Test",
+  "short_name": "HSP Test",
+  "description": "HSP Test: Sound, light, touch, emotion or people: which one wears you out first? Find out with 20 imagined scenes. This is not a medical diagnosis or a validated HSP scale.",
   "start_url": ".",
   "display": "standalone",
   "background_color": "#0a0a1e",

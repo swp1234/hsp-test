@@ -1,33 +1,18 @@
-// HSP Sensory Preferences Check
+// The second tap of a double tap must not answer the next question or press what appears under the finger.
+(function (options) {
+  var last = null;
+  document.addEventListener('click', function (e) {
+    if (!e.isTrusted || !e.detail) return; // keyboard and scripts
+    var quick = last && e.timeStamp - last.time < 400 && Math.abs(e.clientX - last.x) < 30 && Math.abs(e.clientY - last.y) < 30;
+    if (quick && (e.target !== last.target || e.target.closest(options))) { e.preventDefault(); e.stopImmediatePropagation(); return; }
+    last = { time: e.timeStamp, x: e.clientX, y: e.clientY, target: e.target };
+  }, true);
+})('.choice-btn');
+// HSP Test
 (async function initApp() {
     const CATEGORIES = ['sound', 'visual', 'touch', 'emotion', 'social'];
     const STORY_CARD_FONT = '"Outfit", "Noto Sans KR", "Noto Sans JP", "Noto Sans SC", "Noto Sans Devanagari", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
-    const STORY_CARD_I18N = {
-        en: { rendering: '\u23F3 Rendering...', shared: '\u2713 Shared!', saved: '\u2713 Saved to Photos!', shareTitle: 'My Sensory Processing Profile', shareText: 'Explore your sensory preferences on DopaBrain: https://dopabrain.com/hsp-test/', subtitle: 'Private Cognitive Reflection \u2022 DOES Framework', domainsHeader: 'SENSORY DOMAINS TOLERANCE', boxTitle: '\u{1F33F} Sensory Processing Insight', boxLine1: 'Sensory sensitivity reflects deep neural processing and subtlety detection.', boxLine2: 'Prioritize quiet decompression zones to preserve autonomic energy.', footerNote: 'Private client-side reflection \u2022 0 tracking of personal answers' },
-        ko: { rendering: '\u23F3 생성 중...', shared: '\u2713 공유 완료!', saved: '\u2713 이미지 저장 완료!', shareTitle: '나의 감각 처리 프로필', shareText: 'DopaBrain에서 감각 민감성 프로필을 확인해 보세요: https://dopabrain.com/hsp-test/', subtitle: '로컬 비공개 성찰 \u2022 DOES 감각 모델', domainsHeader: '5대 감각 영역 수용도', boxTitle: '\u{1F33F} 감각 처리 인사이트', boxLine1: '높은 감각 민감성은 세밀한 자극 인식과 깊은 정보 처리를 반영합니다.', boxLine2: '조용한 휴식 공간을 확보해 자율신경 에너지를 보호하세요.', footerNote: '브라우저 로컬 비공개 요약 \u2022 개인 응답 추적 없음' },
-        zh: { rendering: '\u23F3 生成中...', shared: '\u2713 已分享!', saved: '\u2713 已保存图片!', shareTitle: '我的高敏感感官档案', shareText: '在 DopaBrain 探索你的感官偏好：https://dopabrain.com/hsp-test/', subtitle: '本地隐私自测 \u2022 DOES 感官框架', domainsHeader: '五大感官维度耐受度', boxTitle: '\u{1F33F} 感官处理洞察', boxLine1: '高度感官敏感反映了更深层的神经加工与细节察觉力。', boxLine2: '为自己保留安静的减压空间，有助于恢复自主神经能量。', footerNote: '纯浏览器本地反思 \u2022 零个人回答追踪' },
-        ja: { rendering: '\u23F3 作成中...', shared: '\u2713 共有しました!', saved: '\u2713 画像を保存しました!', shareTitle: '私の感覚処理プロフィール', shareText: 'DopaBrainで感覚特性をチェック: https://dopabrain.com/hsp-test/', subtitle: 'ローカル非公開リフレクション \u2022 DOESモデル', domainsHeader: '5つの感覚ドメイン受容度', boxTitle: '\u{1F33F} 感覚処理インサイト', boxLine1: '感覚の繊細さは深い神経処理と微細な変化への気づきを示します。', boxLine2: '静かな休息スペースを確保し自律神経のエネルギーを守りましょう。', footerNote: 'ブラウザ完結のプライベート集計 \u2022 回答ログ送信なし' },
-        es: { rendering: '\u23F3 Generando...', shared: '\u2713 ¡Compartido!', saved: '\u2713 ¡Guardado en fotos!', shareTitle: 'Mi perfil de sensibilidad sensorial', shareText: 'Explora tus preferencias sensoriales en DopaBrain: https://dopabrain.com/hsp-test/', subtitle: 'Reflexión privada \u2022 Modelo DOES', domainsHeader: 'TOLERANCIA POR DOMINIO SENSORIAL', boxTitle: '\u{1F33F} Clave de procesamiento sensorial', boxLine1: 'La alta sensibilidad refleja procesamiento profundo y atención al detalle.', boxLine2: 'Reserva zonas tranquilas para recargar tu energía autonómica.', footerNote: 'Resumen privado en el navegador \u2022 0 rastreo de respuestas' },
-        pt: { rendering: '\u23F3 Gerando...', shared: '\u2713 Compartilhado!', saved: '\u2713 Salvo nas fotos!', shareTitle: 'Meu perfil de sensibilidade sensorial', shareText: 'Explore suas preferências sensoriais no DopaBrain: https://dopabrain.com/hsp-test/', subtitle: 'Reflexão privada \u2022 Modelo DOES', domainsHeader: 'TOLERÂNCIA POR DOMÍNIO SENSORIAL', boxTitle: '\u{1F33F} Visão de processamento sensorial', boxLine1: 'A sensibilidade reflete processamento profundo e percepção de sutilezas.', boxLine2: 'Priorize pausas silenciosas para preservar sua energia autonômica.', footerNote: 'Resumo local privado \u2022 0 rastreamento de respostas' },
-        de: { rendering: '\u23F3 Wird erstellt...', shared: '\u2713 Geteilt!', saved: '\u2713 Gespeichert!', shareTitle: 'Mein Sensorik-Profil', shareText: 'Entdecke dein Reizprofil auf DopaBrain: https://dopabrain.com/hsp-test/', subtitle: 'Private Selbstreflexion \u2022 DOES-Modell', domainsHeader: 'REIZTOLERANZ NACH BEREICH', boxTitle: '\u{1F33F} Reizverarbeitungshinweis', boxLine1: 'Hohe Sensibilität zeigt tiefe Informationsverarbeitung und Feinwahrnehmung.', boxLine2: 'Plane ruhige Rückzugszonen ein, um autonome Energie zu schonen.', footerNote: 'Lokale Auswertung im Browser \u2022 Kein Antwort-Tracking' },
-        fr: { rendering: '\u23F3 Création...', shared: '\u2713 Partagé !', saved: '\u2713 Enregistré !', shareTitle: 'Mon profil sensoriel', shareText: 'Explorez votre profil sensoriel sur DopaBrain : https://dopabrain.com/hsp-test/', subtitle: 'Réflexion privée \u2022 Modèle DOES', domainsHeader: 'TOLÉRANCE DES DOMAINES SENSORIELS', boxTitle: '\u{1F33F} Repère sensoriel', boxLine1: 'La sensibilité sensorielle reflète un traitement fin et profond.', boxLine2: 'Aménagez des pauses calmes pour préserver votre énergie autonome.', footerNote: 'Synthèse locale privée \u2022 Aucun suivi des réponses' },
-        ru: { rendering: '\u23F3 Создание...', shared: '\u2713 Поделились!', saved: '\u2713 Сохранено!', shareTitle: 'Мой сенсорный профиль', shareText: 'Изучите свою сенсорную чувствительность на DopaBrain: https://dopabrain.com/hsp-test/', subtitle: 'Личная рефлексия \u2022 Модель DOES', domainsHeader: 'СЕНСОРНАЯ УСТОЙЧИВОСТЬ', boxTitle: '\u{1F33F} Сенсорный инсайт', boxLine1: 'Высокая чувствительность отражает глубокую обработку сигналов и деталей.', boxLine2: 'Выделяйте тихие паузы, чтобы беречь ресурс нервной системы.', footerNote: 'Приватный расчёт в браузере \u2022 Без отслеживания ответов' },
-        hi: { rendering: '\u23F3 बन रहा है...', shared: '\u2713 शेयर किया गया!', saved: '\u2713 फ़ोटो में सेव!', shareTitle: 'मेरा सेंसरी प्रोफ़ाइल कार्ड', shareText: 'DopaBrain पर अपनी सेंसरी संवेदनशीलता जानें: https://dopabrain.com/hsp-test/', subtitle: 'निजी संज्ञानात्मक समीक्षा \u2022 DOES मॉडल', domainsHeader: 'सेंसरी डोमेन सहनशीलता', boxTitle: '\u{1F33F} सेंसरी प्रोसेसिंग अंतर्दृष्टि', boxLine1: 'उच्च संवेदनशीलता गहरी प्रोसेसिंग और सूक्ष्म विवरण पहचान को दर्शाती है।', boxLine2: 'अपनी ऊर्जा बचाने के लिए शांत विश्राम समय प्राथमिकता में रखें।', footerNote: 'ब्राउज़र में निजी सारांश \u2022 उत्तरों की कोई ट्रैकिंग नहीं' },
-        id: { rendering: '\u23F3 Membuat...', shared: '\u2713 Dibagikan!', saved: '\u2713 Tersimpan!', shareTitle: 'Profil Pemrosesan Sensorik Saya', shareText: 'Jelajahi profil sensorik Anda di DopaBrain: https://dopabrain.com/hsp-test/', subtitle: 'Refleksi Pribadi \u2022 Kerangka DOES', domainsHeader: 'TOLERANSI DOMAIN SENSORIK', boxTitle: '\u{1F33F} Wawasan Pemrosesan Sensorik', boxLine1: 'Kepekaan tinggi mencerminkan pemrosesan mendalam dan kejelian detail.', boxLine2: 'Prioritaskan zona tenang untuk menjaga energi sistem saraf.', footerNote: 'Ringkasan privat di browser \u2022 Tanpa pelacakan jawaban' },
-        tr: { rendering: '\u23F3 Hazırlanıyor...', shared: '\u2713 Paylaşıldı!', saved: '\u2713 Kaydedildi!', shareTitle: 'Duyusal İşleme Profilim', shareText: 'DopaBrain üzerinde duyusal profilini keşfet: https://dopabrain.com/hsp-test/', subtitle: 'Özel Bilişsel Yansıma \u2022 DOES Çerçevesi', domainsHeader: 'DUYUSAL ALAN DAYANIKLILIĞI', boxTitle: '\u{1F33F} Duyusal İşleme İçgörüsü', boxLine1: 'Duyusal hassasiyet derin sinirsel işlemeyi ve ince detay farkındalığını yansıtır.', boxLine2: 'Otonom enerjiyi korumak için sessiz dinlenme alanları açın.', footerNote: 'Tarayıcı içi özel özet \u2022 Yanıt takibi yok' }
-    };
-    function getStoryCopy() {
-        const lang = ((typeof i18n !== 'undefined' && i18n.getCurrentLanguage && i18n.getCurrentLanguage()) || document.documentElement.lang || 'en').slice(0, 2).toLowerCase();
-        return STORY_CARD_I18N[lang] || STORY_CARD_I18N.en;
-    }
     const LEVELS_PER_CAT = 4;
-    const RESULT_CONFIG = [
-        { min: 0, max: 20, color: '#4a90d9' },
-        { min: 21, max: 40, color: '#2ecc71' },
-        { min: 41, max: 60, color: '#3498db' },
-        { min: 61, max: 80, color: '#9b59b6' },
-        { min: 81, max: 100, color: '#e74c3c' }
-    ];
     const RESET_CTA_COPY = {
         en: { kicker: 'TRY ONE SMALL STEP', title: 'Build a private 5-minute reset card', desc: 'Choose what feels strongest right now and get a small timed plan. Your selections stay in this browser.', action: 'Open 5-minute reset' },
         ko: { kicker: '작은 행동 하나 시작하기', title: '비공개 5분 감각 리셋 카드 만들기', desc: '지금 가장 강한 자극을 고르고 짧은 시간별 계획을 받으세요. 선택값은 이 브라우저에만 남습니다.', action: '5분 리셋 열기' },
@@ -50,9 +35,6 @@
     let sensoryResetViewSent = false;
     let sensoryResetObserver = null;
     let introCtaViewSent = false;
-    let introStickyViewSent = false;
-    let introStickyMountTimer = null;
-    let introPrimaryObserver = null;
     let autoStartConsumed = false;
 
     const screens = {
@@ -64,6 +46,7 @@
     const startBtn = document.getElementById('btn-start');
     const introCtaPanel = document.querySelector('.intro-cta-panel');
     const aboutTestSection = document.querySelector('.about-test-section');
+    const endStartBtn = document.getElementById('btn-start-end');
     const handleBtn = document.getElementById('btn-handle');
     const limitBtn = document.getElementById('btn-limit');
     const copyBtn = document.getElementById('btn-copy');
@@ -112,13 +95,9 @@
     }
 
     function getSeoAwareUrl() {
-        if (window.i18n && typeof window.i18n.getSeoHref === 'function') {
-            return window.i18n.getSeoHref(window.i18n.getCurrentLanguage());
-        }
-
         const url = new URL(window.location.origin + window.location.pathname);
         const lang = window.i18n ? window.i18n.getCurrentLanguage() : 'en';
-        if (lang && lang !== 'ko') url.searchParams.set('lang', lang);
+        if (lang && lang !== 'en') url.searchParams.set('lang', lang);
         return url.toString();
     }
 
@@ -132,98 +111,6 @@
             }
         });
         window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
-        if (name === 'intro') {
-            scheduleIntroStickyStart();
-        } else {
-            removeIntroStickyStart();
-        }
-    }
-
-    function shouldShowIntroStickyStart() {
-        if (getAutoStartSurface()) return false;
-        if (!screens.intro?.classList.contains('active')) return false;
-        try {
-            return window.matchMedia('(pointer: coarse)').matches || window.innerWidth < 720;
-        } catch (error) {
-            return window.innerWidth < 720;
-        }
-    }
-
-    function updateIntroStickyLabel() {
-        const sticky = document.querySelector('.hsp-intro-sticky-start');
-        const label = sticky?.querySelector('.hsp-intro-sticky-label');
-        if (label) label.textContent = t('app.start');
-    }
-
-    function trackIntroStickyView() {
-        if (introStickyViewSent) return;
-        introStickyViewSent = true;
-        trackEvent('hsp_intro_sticky_view', {
-            app_name: 'hsp-test',
-            event_category: 'hsp_test',
-            cta_surface: 'intro_sticky'
-        });
-    }
-
-    function removeIntroStickyStart() {
-        if (introPrimaryObserver) {
-            introPrimaryObserver.disconnect();
-            introPrimaryObserver = null;
-        }
-        if (introStickyMountTimer) {
-            clearTimeout(introStickyMountTimer);
-            introStickyMountTimer = null;
-        }
-        document.querySelector('.hsp-intro-sticky-start')?.remove();
-        document.body.classList.remove('has-hsp-intro-sticky-start');
-    }
-
-    function syncIntroStickyVisibility(button, visible) {
-        if (!button) return;
-        button.classList.toggle('is-hidden', Boolean(visible));
-    }
-
-    function mountIntroStickyStart() {
-        if (!shouldShowIntroStickyStart() || document.querySelector('.hsp-intro-sticky-start')) return;
-        const button = document.createElement('button');
-        button.type = 'button';
-        button.className = 'hsp-intro-sticky-start';
-        button.setAttribute('data-cta-surface', 'intro_sticky');
-        button.innerHTML = '<span class="hsp-intro-sticky-label"></span>';
-        button.addEventListener('click', () => startTest('intro_sticky'));
-        document.body.appendChild(button);
-        document.body.classList.add('has-hsp-intro-sticky-start');
-        updateIntroStickyLabel();
-
-        const primaryStart = document.getElementById('btn-start');
-        if (primaryStart && typeof IntersectionObserver === 'function') {
-            const rect = primaryStart.getBoundingClientRect();
-            const initiallyVisible = rect.top < window.innerHeight && rect.bottom > 0;
-            syncIntroStickyVisibility(button, initiallyVisible);
-            introPrimaryObserver = new IntersectionObserver((entries) => {
-                entries.forEach((entry) => {
-                    syncIntroStickyVisibility(button, entry.isIntersecting);
-                });
-            }, { threshold: 0.15 });
-            introPrimaryObserver.observe(primaryStart);
-        } else {
-            trackIntroStickyView();
-        }
-        if (!button.classList.contains('is-hidden')) {
-            trackIntroStickyView();
-        }
-    }
-
-    function scheduleIntroStickyStart() {
-        if (introStickyMountTimer) clearTimeout(introStickyMountTimer);
-        introStickyMountTimer = setTimeout(() => {
-            introStickyMountTimer = null;
-            mountIntroStickyStart();
-        }, 700);
-    }
-
-    function getResultConfig(percent) {
-        return RESULT_CONFIG.find((config) => percent >= config.min && percent <= config.max) || RESULT_CONFIG[RESULT_CONFIG.length - 1];
     }
 
     function renderCategory() {
@@ -242,6 +129,7 @@
 
     function renderLevel() {
         if (isAnimating) return;
+        shownAt = performance.now();
 
         const category = CATEGORIES[currentCat];
         const levelKey = `l${currentLevel + 1}`;
@@ -283,8 +171,10 @@
         showResult();
     }
 
+    let shownAt = 0;
     function handleChoice(canHandle) {
-        if (isAnimating) return;
+        // The second half of a double tap must not answer the next scene.
+        if (isAnimating || performance.now() - shownAt < 350) return;
         isAnimating = true;
 
         const button = canHandle ? handleBtn : limitBtn;
@@ -376,76 +266,66 @@
         });
     }
 
-    function drawRadar() {
-        const svg = document.getElementById('radar-chart');
-        if (!svg) return;
+    function getVerdict() {
+        const max = Math.max(...catScores);
+        const first = CATEGORIES.filter((_, index) => catScores[index] === max);
+        const key = max === 0 ? 'none' : first.length === 1 ? first[0] : first.length === 2 ? 'two' : 'many';
+        const name = (category) => t(`categories.${category}.name`);
+        const passed = catScores.reduce((sum, score) => sum + LEVELS_PER_CAT - score, 0);
+        const tips = (group) => (key === 'two' ? first : [key]).map((item) => t(`verdict.${group}.${item}`)).join(' ');
+        return {
+            lead: t(`verdict.lead.${key}`).replace('{a}', name(first[0])).replace('{b}', name(first[1] || first[0])),
+            count: t('verdict.count').replace('{n}', String(passed)),
+            when: tips('when'),
+            tryThis: tips('try'),
+            rows: CATEGORIES.map((category, index) => {
+                const handled = LEVELS_PER_CAT - catScores[index];
+                return {
+                    emoji: t(`categories.${category}.emoji`),
+                    name: name(category),
+                    handled,
+                    first: max > 0 && catScores[index] === max,
+                    note: handled === LEVELS_PER_CAT
+                        ? t('verdict.all')
+                        : t('verdict.stop').replace('{s}', t(`categories.${category}.l${handled + 1}.title`))
+                };
+            })
+        };
+    }
 
-        const cx = 150;
-        const cy = 150;
-        const maxR = 110;
-        const angleStep = (2 * Math.PI) / CATEGORIES.length;
-        const offset = -Math.PI / 2;
-        const values = catScores.map((score) => (score / LEVELS_PER_CAT) * 100);
-
-        function getPoint(index, radius) {
-            const angle = offset + index * angleStep;
-            return {
-                x: cx + radius * Math.cos(angle),
-                y: cy + radius * Math.sin(angle)
-            };
-        }
-
-        let html = '';
-
-        for (let ring = 0.25; ring <= 1; ring += 0.25) {
-            const points = CATEGORIES.map((_, index) => getPoint(index, maxR * ring));
-            html += `<polygon points="${points.map((point) => `${point.x},${point.y}`).join(' ')}" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>`;
-        }
-
-        CATEGORIES.forEach((_, index) => {
-            const point = getPoint(index, maxR);
-            html += `<line x1="${cx}" y1="${cy}" x2="${point.x}" y2="${point.y}" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>`;
-        });
-
-        const dataPoints = values.map((value, index) => getPoint(index, maxR * Math.max(value, 5) / 100));
-        html += `<polygon points="${dataPoints.map((point) => `${point.x},${point.y}`).join(' ')}" fill="rgba(124,58,237,0.2)" stroke="var(--primary)" stroke-width="2.5" class="radar-data"/>`;
-
-        dataPoints.forEach((point) => {
-            html += `<circle cx="${point.x}" cy="${point.y}" r="5" fill="var(--primary)" stroke="var(--bg)" stroke-width="2"/>`;
-        });
-
-        CATEGORIES.forEach((category, index) => {
-            const point = getPoint(index, maxR + 30);
-            const emoji = t(`categories.${category}.emoji`);
-            const name = t(`categories.${category}.name`);
-            const value = Math.round(values[index]);
-            const anchor = point.x < cx - 10 ? 'end' : point.x > cx + 10 ? 'start' : 'middle';
-            html += `<text x="${point.x}" y="${point.y - 6}" text-anchor="${anchor}" font-size="12" font-weight="600" dominant-baseline="middle">${emoji}</text>`;
-            html += `<text x="${point.x}" y="${point.y + 10}" text-anchor="${anchor}" font-size="10" dominant-baseline="middle">${name} ${value}%</text>`;
-        });
-
-        svg.innerHTML = html;
+    function renderVerdict() {
+        const verdict = getVerdict();
+        document.getElementById('result-heading').textContent = verdict.lead;
+        document.getElementById('verdict-count').textContent = verdict.count;
+        document.getElementById('verdict-when').textContent = verdict.when;
+        document.getElementById('verdict-try').textContent = verdict.tryThis;
+        const list = document.getElementById('verdict-list');
+        list.replaceChildren(...verdict.rows.map((row) => {
+            const item = document.createElement('li');
+            if (row.first) item.className = 'is-first';
+            const name = document.createElement('strong');
+            name.textContent = `${row.emoji} ${row.name}`;
+            const dots = document.createElement('span');
+            dots.className = 'verdict-dots';
+            dots.setAttribute('role', 'img');
+            dots.setAttribute('aria-label', `${row.handled} / ${LEVELS_PER_CAT}`);
+            for (let i = 0; i < LEVELS_PER_CAT; i += 1) {
+                const dot = document.createElement('i');
+                if (i < row.handled) dot.className = 'on';
+                dots.appendChild(dot);
+            }
+            const note = document.createElement('span');
+            note.className = 'verdict-note';
+            note.textContent = row.note;
+            item.append(name, dots, note);
+            return item;
+        }));
     }
 
     function showResult(shouldTrack = true) {
-        const total = catScores.reduce((sum, score) => sum + score, 0);
-        const percent = Math.round((total / (CATEGORIES.length * LEVELS_PER_CAT)) * 100);
-        const resultConfig = getResultConfig(percent);
-
         hasCurrentResult = true;
 
-        const gauge = document.getElementById('result-gauge-fill');
-        const gaugeText = document.getElementById('result-percent');
-        gauge.style.background = `conic-gradient(${resultConfig.color} 0deg, ${resultConfig.color} 0deg, rgba(255,255,255,0.08) 0deg)`;
-        gaugeText.textContent = '0%';
-
-        setTimeout(() => {
-            const degrees = (percent / 100) * 360;
-            gauge.style.background = `conic-gradient(${resultConfig.color} 0deg, ${resultConfig.color} ${degrees}deg, rgba(255,255,255,0.08) ${degrees}deg)`;
-            gaugeText.textContent = `${percent}%`;
-        }, 400);
-
-        drawRadar();
+        renderVerdict();
         updateSensoryResetCta();
         showScreen('result');
         focusResultHeading();
@@ -464,16 +344,9 @@
 
     async function copyShareUrl() {
         const shareUrl = getSeoAwareUrl();
-        try {
-            await navigator.clipboard.writeText(shareUrl);
-            const original = t('share.copyUrl');
-            copyBtn.textContent = t('share.copied');
-            setTimeout(() => {
-                copyBtn.textContent = original;
-            }, 1800);
-        } catch (error) {
-            window.prompt('Copy this URL', shareUrl);
-        }
+        if (!await SaveShare.copy(shareUrl)) return;
+        copyBtn.textContent = t('share.copied');
+        setTimeout(() => { copyBtn.textContent = t('share.copyUrl'); }, 1800);
 
         trackEvent('hsp_share_click', {
             app_name: 'hsp-test',
@@ -490,223 +363,126 @@
         }
     }
 
-    function generateAndShareCard() {
-        const sc = getStoryCopy();
+    async function generateAndShareCard() {
         const btn = storyCardBtn;
         const orig = btn ? btn.textContent : '';
-        if (btn) { btn.textContent = sc.rendering; btn.disabled = true; }
+        if (btn) { btn.disabled = true; }
 
         try {
             const canvas = renderStoryCardCanvas();
             if (!canvas) throw new Error('Canvas rendering failed');
 
-            canvas.toBlob(async (blob) => {
-                if (!blob) throw new Error('Blob creation failed');
-                const file = new File([blob], 'sensory-profile-card.png', { type: 'image/png' });
+            const blob = SaveShare.png(canvas);
+            const file = new File([blob], 'hsp-test-result.png', { type: 'image/png' });
 
-                if (navigator.canShare && navigator.canShare({ files: [file] })) {
-                    try {
-                        await navigator.share({
-                            files: [file],
-                            title: sc.shareTitle,
-                            text: sc.shareText
-                        });
-                        trackEvent('hsp_share_click', {
-                            app_name: 'hsp-test',
-                            event_category: 'hsp_test',
-                            method: 'story_card_native'
-                        });
-                        if (btn) { btn.textContent = sc.shared; setTimeout(() => { btn.textContent = orig; btn.disabled = false; }, 2500); }
+            if (!SaveShare.inApp && navigator.canShare && navigator.canShare({ files: [file] })) {
+                try {
+                    await navigator.share({
+                        files: [file],
+                        title: t('app.h1'),
+                        text: `${t('verdict.share')} ${getSeoAwareUrl()}`
+                    });
+                    trackEvent('hsp_share_click', {
+                        app_name: 'hsp-test',
+                        event_category: 'hsp_test',
+                        method: 'story_card_native'
+                    });
+                    if (btn) { btn.textContent = t('verdict.saved'); setTimeout(() => { btn.textContent = orig; btn.disabled = false; }, 2500); }
+                    return;
+                } catch (shareErr) {
+                    if (shareErr.name === 'AbortError') {
+                        if (btn) { btn.textContent = orig; btn.disabled = false; }
                         return;
-                    } catch (shareErr) {
-                        if (shareErr.name === 'AbortError') {
-                            if (btn) { btn.textContent = orig; btn.disabled = false; }
-                            return;
-                        }
                     }
                 }
+            }
 
-                const url = URL.createObjectURL(blob);
-                const a = document.createElement('a');
-                a.href = url;
-                a.download = 'sensory-profile-card.png';
-                document.body.appendChild(a);
-                a.click();
-                document.body.removeChild(a);
-                setTimeout(() => URL.revokeObjectURL(url), 10000);
+            if (!SaveShare.download(blob, 'hsp-test-result.png')) { if (btn) { btn.textContent = orig; btn.disabled = false; } return; }
 
-                trackEvent('hsp_share_click', {
-                    app_name: 'hsp-test',
-                    event_category: 'hsp_test',
-                    method: 'story_card_download'
-                });
-                if (btn) { btn.textContent = sc.saved; setTimeout(() => { btn.textContent = orig; btn.disabled = false; }, 2500); }
-            }, 'image/png');
+            trackEvent('hsp_share_click', {
+                app_name: 'hsp-test',
+                event_category: 'hsp_test',
+                method: 'story_card_download'
+            });
+            if (btn) { btn.textContent = t('verdict.saved'); setTimeout(() => { btn.textContent = orig; btn.disabled = false; }, 2500); }
         } catch (err) {
             console.warn('Sensory story card failed:', err);
             if (btn) { btn.textContent = orig; btn.disabled = false; }
         }
     }
 
+    function wrapText(ctx, text, maxWidth) {
+        const units = /[\u3040-\u30ff\u4e00-\u9fff]/.test(text) ? Array.from(text) : text.split(/(?<= )/);
+        const lines = [''];
+        units.forEach((unit) => {
+            const line = lines[lines.length - 1] + unit;
+            if (ctx.measureText(line.trimEnd()).width > maxWidth && lines[lines.length - 1]) lines.push(unit);
+            else lines[lines.length - 1] = line;
+        });
+        return lines.map((line) => line.trim());
+    }
+
     function renderStoryCardCanvas() {
-        const sc = getStoryCopy();
         const canvas = document.createElement('canvas');
         canvas.width = 1080;
-        canvas.height = 1920;
+        canvas.height = 1350;
         const ctx = canvas.getContext('2d');
         if (!ctx) return null;
-
-        const total = catScores.reduce((sum, score) => sum + score, 0);
-        const percent = Math.round((total / (CATEGORIES.length * LEVELS_PER_CAT)) * 100);
-        const resultConfig = getResultConfig(percent);
-        const themeColor = resultConfig.color || '#a855f7';
-
-        // Background
-        const bgGrad = ctx.createLinearGradient(0, 0, 1080, 1920);
-        bgGrad.addColorStop(0, '#0a0618');
-        bgGrad.addColorStop(0.4, '#170b33');
-        bgGrad.addColorStop(1, '#0b0717');
-        ctx.fillStyle = bgGrad;
-        ctx.fillRect(0, 0, 1080, 1920);
-
-        // Glowing orb
-        const glow = ctx.createRadialGradient(540, 560, 50, 540, 560, 460);
-        glow.addColorStop(0, themeColor + '55');
-        glow.addColorStop(0.6, themeColor + '15');
-        glow.addColorStop(1, 'transparent');
-        ctx.fillStyle = glow;
-        ctx.fillRect(60, 120, 960, 900);
-
-        // Inner frame
-        ctx.save();
-        ctx.strokeStyle = 'rgba(168, 85, 247, 0.22)';
-        ctx.lineWidth = 2;
-        ctx.beginPath();
-        drawRoundRect(ctx, 60, 60, 960, 1800, 40);
-        ctx.stroke();
-        ctx.restore();
-
-        // Top Brand Header
-        ctx.textAlign = 'center';
-        ctx.fillStyle = '#c084fc';
-        ctx.font = '800 24px ' + STORY_CARD_FONT;
-        ctx.letterSpacing = '6px';
-        ctx.fillText('D O P A B R A I N', 540, 140);
-        ctx.letterSpacing = '0px';
-
-        ctx.fillStyle = '#ffffff';
-        ctx.font = '900 46px ' + STORY_CARD_FONT;
-        ctx.fillText(t('result.profileTitle') || 'Sensory Processing Profile', 540, 210);
-
-        ctx.fillStyle = '#94a3b8';
-        ctx.font = '500 24px ' + STORY_CARD_FONT;
-        ctx.fillText(sc.subtitle, 540, 255);
-
-        // Central Meter Ring
-        const cx = 540;
-        const cy = 560;
-        const radius = 175;
-
-        // Outer ring track
-        ctx.beginPath();
-        ctx.arc(cx, cy, radius, 0, Math.PI * 2);
-        ctx.strokeStyle = 'rgba(255, 255, 255, 0.08)';
-        ctx.lineWidth = 26;
-        ctx.stroke();
-
-        // Progress arc
-        const startAngle = -Math.PI / 2;
-        const endAngle = startAngle + (Math.PI * 2 * (percent / 100));
-        ctx.beginPath();
-        ctx.arc(cx, cy, radius, startAngle, endAngle);
-        ctx.strokeStyle = themeColor;
-        ctx.lineWidth = 26;
-        ctx.lineCap = 'round';
-        ctx.stroke();
-
-        // Center Percent Text
-        ctx.fillStyle = '#ffffff';
-        ctx.font = '900 86px ' + STORY_CARD_FONT;
-        ctx.fillText(percent + '%', cx, cy + 18);
-
-        ctx.fillStyle = '#c084fc';
-        ctx.font = '700 24px ' + STORY_CARD_FONT;
-        ctx.fillText(t('result.overallLevel') || 'Scenes not continued', cx, cy + 62);
-
-        // Section Title: Category Breakdown
-        ctx.textAlign = 'left';
-        ctx.fillStyle = '#e2e8f0';
-        ctx.font = '800 28px ' + STORY_CARD_FONT;
-        ctx.fillText(sc.domainsHeader, 130, 850);
-
-        // Categories list
-        CATEGORIES.forEach((cat, idx) => {
-            const y = 920 + idx * 110;
-            const score = catScores[idx] || 0;
-            const catPercent = Math.round((score / LEVELS_PER_CAT) * 100);
-            const emoji = t(`categories.${cat}.emoji`) || '';
-            const name = t(`categories.${cat}.name`) || cat;
-
-            // Emoji & Name
-            ctx.fillStyle = '#ffffff';
-            ctx.font = '700 28px ' + STORY_CARD_FONT;
-            ctx.fillText(`${emoji}  ${name}`, 130, y);
-
-            // Percent Text
-            ctx.textAlign = 'right';
-            ctx.fillStyle = '#cbd5e1';
-            ctx.font = '700 26px ' + STORY_CARD_FONT;
-            ctx.fillText(`${catPercent}%`, 950, y);
-            ctx.textAlign = 'left';
-
-            // Bar background
-            ctx.fillStyle = 'rgba(255, 255, 255, 0.08)';
+        const verdict = getVerdict();
+        const lang = window.i18n?.getCurrentLanguage?.() || 'en';
+        // Korean fonts lack many Chinese and Japanese glyphs, which would mix two typefaces in one line.
+        const cardFont = ({ zh: '"Noto Sans SC", "PingFang SC", "Microsoft YaHei", ', ja: '"Noto Sans JP", "Hiragino Sans", "Yu Gothic", ' }[lang] || '') + STORY_CARD_FONT;
+        const font = (weight, size) => { ctx.font = `${weight} ${size}px ${cardFont}`; };
+        const box = (x, y, w, h, r, fill) => {
+            ctx.fillStyle = fill;
             ctx.beginPath();
-            drawRoundRect(ctx, 130, y + 16, 820, 18, 9);
+            drawRoundRect(ctx, x, y, w, h, r);
             ctx.fill();
+        };
 
-            // Bar fill
-            if (catPercent > 0) {
-                const fillGrad = ctx.createLinearGradient(130, 0, 950, 0);
-                fillGrad.addColorStop(0, '#7c3aed');
-                fillGrad.addColorStop(1, '#c084fc');
-                ctx.fillStyle = fillGrad;
+        ctx.fillStyle = '#FBFAF5';
+        ctx.fillRect(0, 0, 1080, 1350);
+        box(0, 0, 1080, 430, 0, '#E7E1F7');
+
+        ctx.textAlign = 'center';
+        ctx.fillStyle = '#6242AD';
+        font(700, 34);
+        ctx.fillText(t('app.h1'), 540, 100);
+
+        ctx.fillStyle = '#242039';
+        let size = 68;
+        let lines;
+        do {
+            size -= 4;
+            font(800, size);
+            lines = wrapText(ctx, verdict.lead, 900);
+        } while (size > 40 && lines.length > 3);
+        const lineHeight = size * 1.25;
+        const top = 262 - ((lines.length - 1) * lineHeight) / 2 + size * 0.35;
+        lines.forEach((line, index) => ctx.fillText(line, 540, top + index * lineHeight));
+
+        verdict.rows.forEach((row, index) => {
+            const y = 480 + index * 142;
+            box(70, y, 940, 122, 28, row.first ? '#FFE1D3' : '#FFFFFF');
+            ctx.textAlign = 'left';
+            ctx.fillStyle = '#242039';
+            font(700, 36);
+            ctx.fillText(`${row.emoji} ${row.name}`, 110, y + 52, 560);
+            ctx.fillStyle = '#625F70';
+            font(500, 27);
+            ctx.fillText(row.note, 110, y + 96, 860);
+            for (let i = 0; i < LEVELS_PER_CAT; i += 1) {
                 ctx.beginPath();
-                drawRoundRect(ctx, 130, y + 16, Math.max(20, (catPercent / 100) * 820), 18, 9);
+                ctx.arc(808 + i * 50, y + 40, 15, 0, Math.PI * 2);
+                ctx.fillStyle = i < row.handled ? '#6242AD' : '#D9D3EA';
                 ctx.fill();
             }
         });
 
-        // Sensory Regulation Box
-        ctx.save();
-        ctx.fillStyle = 'rgba(23, 11, 51, 0.85)';
-        ctx.strokeStyle = 'rgba(168, 85, 247, 0.3)';
-        ctx.lineWidth = 1.5;
-        ctx.beginPath();
-        drawRoundRect(ctx, 130, 1490, 820, 200, 24);
-        ctx.fill();
-        ctx.stroke();
-
-        ctx.fillStyle = '#e9d5ff';
-        ctx.font = '800 26px ' + STORY_CARD_FONT;
-        ctx.fillText(sc.boxTitle, 160, 1545);
-
-        ctx.fillStyle = '#cbd5e1';
-        ctx.font = '500 22px ' + STORY_CARD_FONT;
-        ctx.fillText(sc.boxLine1, 160, 1595);
-        ctx.fillText(sc.boxLine2, 160, 1635);
-        ctx.restore();
-
-        // Footer Brand & Privacy
         ctx.textAlign = 'center';
-        ctx.fillStyle = '#a855f7';
-        ctx.font = '800 28px ' + STORY_CARD_FONT;
-        ctx.fillText('dopabrain.com/hsp-test', 540, 1755);
-
-        ctx.fillStyle = '#64748b';
-        ctx.font = '500 21px ' + STORY_CARD_FONT;
-        ctx.fillText(sc.footerNote, 540, 1795);
-
+        ctx.fillStyle = '#6242AD';
+        font(700, 32);
+        ctx.fillText('dopabrain.com/hsp-test', 540, 1275);
         return canvas;
     }
 
@@ -777,8 +553,6 @@
                 } else if (screens.result.classList.contains('active') && hasCurrentResult) {
                     showResult(false);
                     updateRelatedLinks(nextLang);
-                } else {
-                    updateIntroStickyLabel();
                 }
                 updateRelatedLinks(nextLang);
             });
@@ -820,6 +594,7 @@
         startTest(startBtn.getAttribute('data-cta-surface') || 'intro_primary');
     });
 
+    endStartBtn?.addEventListener('click', () => startTest('intro_end'));
     handleBtn?.addEventListener('click', () => handleChoice(true));
     limitBtn?.addEventListener('click', () => handleChoice(false));
     copyBtn?.addEventListener('click', copyShareUrl);
@@ -1016,8 +791,6 @@
         if (autoStartSurface && !autoStartConsumed && screens.intro?.classList.contains('active')) {
             autoStartConsumed = true;
             setTimeout(() => startTest(autoStartSurface), 80);
-        } else {
-            scheduleIntroStickyStart();
         }
     }
 })();

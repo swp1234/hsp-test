@@ -168,7 +168,7 @@
     });
     document.getElementById('copy').addEventListener('click', function () {
         var value = [document.getElementById('resultTitle').textContent].concat(Array.from(document.querySelectorAll('.priority')).map(function (item) { return item.textContent; }), [text('requestTitle') + ': ' + document.getElementById('requestText').textContent]).join('\n');
-        navigator.clipboard.writeText(value).then(function () { track('sensory_map_copy'); showToast(text('copied')); }).catch(function () { showToast(text('copyFail')); });
+        SaveShare.copy(value).then(function (done) { if (!done) return; track('sensory_map_copy'); showToast(text('copied')); });
     });
     document.getElementById('language').addEventListener('change', function (event) {
         lang = normalizeLanguage(event.target.value); try { localStorage.setItem('app_language', lang); } catch (error) {} updateUrl(); applyLanguage(); track('sensory_map_language_change', { selected_language: lang });

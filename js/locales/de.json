@@ -1,21 +1,21 @@
 {
   "meta": {
-    "title": "HSP-Sinnespräferenzen - private Selbstreflexion",
-    "description": "Reflektiere fünf vorgestellte Reizkategorien und wähle einen praktischen nächsten Schritt. Dies ist keine Diagnose oder validierte Skala."
+    "title": "HSP Test - Bist du hochsensibel? Kostenloser Test",
+    "description": "HSP Test: Geräusche, Licht, Berührung, Gefühle oder Menschen: Was macht dich zuerst müde? Finde es mit 20 vorgestellten Szenen heraus. Das ist keine medizinische Diagnose und keine geprüfte HSP-Skala."
   },
   "a11y": {
     "skip": "Zum Hauptinhalt springen"
   },
   "app": {
-    "h1": "HSP-Sinnespräferenzen prüfen",
-    "subtitle": "Private Selbstreflexion · keine Diagnose",
-    "heroDesc": "Wähle in fünf vorgestellten Reizkategorien, wo du stoppen würdest. Die Zusammenfassung beschreibt nur diese Auswahl und bestimmt keinen HSP-Status.",
-    "badge": "5 vorgestellte Kategorien",
-    "info1": "5 Kategorien",
-    "info2": "~3 Min",
-    "info3": "Lokales Ergebnis",
-    "disclaimer": "Keine Diagnose, Perzentile, Bevölkerungsvergleiche oder Anmeldung.",
-    "start": "Private Reflexion starten",
+    "h1": "HSP Test - Selbsteinschätzung für Hochsensible",
+    "subtitle": "Was macht dich zuerst müde?",
+    "heroDesc": "Lies Szenen, die immer intensiver werden, und halte an, wo es dir zu viel wird. Du siehst, welcher Sinn zuerst müde wird und was du heute ausprobieren kannst.",
+    "badge": "Selbstcheck für Hochsensible",
+    "info1": "5 Sinne",
+    "info2": "Etwa 3 Min.",
+    "info3": "Ohne Anmeldung",
+    "disclaimer": "Zum Spaß und zur Selbstreflexion, keine Diagnose. Deine Antworten werden nirgendwohin gesendet.",
+    "start": "Test starten",
     "loading": "Wird geladen...",
     "allTools": "Alle Tools ↗"
   },
@@ -135,9 +135,9 @@
     "profileTitle": "Zusammenfassung deiner Reaktionen",
     "radarTitle": "Auswahl nach Reizkategorie ansehen",
     "overallLevel": "Nicht fortgesetzte Szenen",
-    "boundary": "Diese lokale Zusammenfassung zeigt nur deine Auswahl in vorgestellten Situationen. Sie bestimmt keinen HSP-Status und vergleicht dich nicht mit anderen.",
-    "retake": "Private Reflexion wiederholen",
-    "moreTests": "Optional: weitere Aktivitäten",
+    "boundary": "Dieses Ergebnis zeigt nur, was du in vorgestellten Szenen gewählt hast. Es entscheidet nicht, ob du hochsensibel bist, und vergleicht dich nicht mit anderen.",
+    "retake": "Noch einmal",
+    "moreTests": "Was du als Nächstes tun kannst",
     "recommendedNext": "Empfohlener nächster Schritt"
   },
   "share": {
@@ -167,7 +167,7 @@
     "introP1": "Du liest vorgestellte Szenen aus fünf Kategorien und hörst auf, wenn deine Grenze erreicht ist. Das Ergebnis beschreibt nur diese Entscheidungen. Es ist kein validierter Fragebogen, keine Diagnose und kein Vergleich mit anderen.",
     "introNote": "Deine Auswahl und dein Ergebnis werden nicht an die Analyse gesendet. Bei starken, plötzlichen, anhaltenden oder gefährlichen Beschwerden hole dir fachliche oder dringende Hilfe.",
     "methodologyTitle": "So wird das Ergebnis berechnet",
-    "methodologyDesc": "Es gibt fünf Kategorien: Geräusche, Licht, Berührung, Gefühle und Soziales. Jede hat vier Szenen, die immer intensiver werden, insgesamt 20. Der Prozentwert ist der Anteil der Szenen, die du nicht fortgesetzt hast, einschließlich der Szene, bei der du aufgehört hast. Wenn du alle fortsetzt, ist das Ergebnis 0 %. Eine höhere Zahl bedeutet, dass du früher aufgehört hast.",
+    "methodologyDesc": "Es gibt fünf Kategorien: Geräusche, Licht, Berührung, Gefühle und Soziales. Jede hat vier Szenen, die immer intensiver werden, insgesamt 20. Das Ergebnis nennt die Kategorie, in der du am frühesten gestoppt hast. Die gefüllten Punkte zeigen, wie viele Szenen du dort aushalten würdest.",
     "bandsTitle": "Was die Forschung über Sensibilitätsgruppen sagt",
     "bandsNote": "Diese Zahlen stammen aus einer Studie von 2018 mit 906 Erwachsenen, die die Skala für hochsensible Personen (HSP) ausfüllten. Dieser Test stellt andere Fragen und kann dir daher nicht sagen, zu welcher Gruppe du gehörst.",
     "bandLowTitle": "Geringe Sensibilität, 29 %:",
@@ -192,16 +192,53 @@
     "reviewTeam": "DopaBrain Redaktion"
   },
   "button": {
-    "storyCard": "✨ Sensorik-Profilkarte speichern"
+    "storyCard": "Ergebnisbild speichern"
   },
   "curated": {
-    "badge": "EVIDENZBASIERTE LEKTÜRE",
-    "title": "Ausgewählte Literatur zu Hochsensibilität",
+    "badge": "ZUM WEITERLESEN",
+    "title": "Bücher über Hochsensibilität",
     "book1Title": "Sind Sie hochsensibel? Wie Sie Ihre Stärken nutzen",
     "book1Desc": "Von Dr. Elaine N. Aron • Das Grundlagenwerk zur sensorischen Verarbeitungssensibilität.",
     "book2Title": "Sensibel: Die verborgene Superkraft",
     "book2Desc": "Von Jenn Granneman & Andre Sólo • Empathie und Tiefenverarbeitung in einer lauten Welt nutzen.",
     "readPill": "Ressource ansehen ↗",
     "disclosure": "Hinweis zu Affiliate-Links: Als Amazon-Partner verdient DopaBrain an qualifizierten Käufen, ohne Mehrkosten für dich."
+  },
+  "verdict": {
+    "lead": {
+      "sound": "Geräusche haben dich zuerst müde gemacht",
+      "visual": "Licht und Bildschirme haben dich zuerst müde gemacht",
+      "touch": "Berührung hat dich zuerst müde gemacht",
+      "emotion": "Die Gefühle anderer haben dich zuerst müde gemacht",
+      "social": "Viele Menschen haben dich zuerst müde gemacht",
+      "two": "Zwei Dinge haben dich zuerst müde gemacht: {a}, {b}",
+      "many": "Mehreres hat dich etwa gleich müde gemacht",
+      "none": "Du bist durch alle Szenen gegangen"
+    },
+    "count": "Bei {n} von 20 Szenen hast du gesagt: Das halte ich aus.",
+    "stop": "Gestoppt bei „{s}“",
+    "all": "Bis zum Ende in Ordnung",
+    "whenTitle": "Wann du es merken kannst",
+    "tryTitle": "Probier das",
+    "when": {
+      "sound": "Wo sich mehrere Geräusche überlagern, kann deine Konzentration schnell nachlassen.",
+      "visual": "Bei hellem Licht oder flackernden Bildschirmen können Augen und Kopf zuerst müde werden.",
+      "touch": "Ein Etikett oder rauer Stoff kann dich den ganzen Tag stören.",
+      "emotion": "Eine traurige Geschichte oder ein schwerer Anruf kann dich noch lange beschäftigen.",
+      "social": "Auch nach einem schönen Treffen möchtest du vielleicht erst einmal allein sein.",
+      "many": "Mehrere Reize gleichzeitig können schwerer sein als ein einzelner.",
+      "none": "Du hast selbst bei intensiven Szenen nicht gestoppt. An einem müden Tag kann das anders sein."
+    },
+    "try": {
+      "sound": "Nimm Ohrstöpsel oder Kopfhörer mit und halte dir nach lauten Terminen zehn ruhige Minuten frei.",
+      "visual": "Dimme das Licht eine Stufe und senke die Bildschirmhelligkeit. Auch ein Platz mit Blick zur Wand oder zum Fenster hilft.",
+      "touch": "Schneide Etiketten heraus und leg dir ein bequemes Outfit bereit. Trag neue Kleidung erst eine Stunde zu Hause.",
+      "emotion": "Geh nach einem Anruf oder den Nachrichten kurz spazieren und notiere, welche Gefühle deine sind und welche nicht.",
+      "social": "Leg vorher fest, wann du gehst, und halte dir den nächsten Morgen frei.",
+      "many": "Reduziere dort, wo du gerade bist, zuerst nur eines: Geräusche, Licht oder Menschen.",
+      "none": "Mach den Test noch einmal, wenn du erschöpft bist, und schau, ob du woanders stoppst."
+    },
+    "saved": "Gespeichert",
+    "share": "Was macht dich zuerst müde? HSP-Test"
   }
 }

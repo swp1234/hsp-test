@@ -1,21 +1,21 @@
 {
   "meta": {
-    "title": "Préférences sensorielles HSP - réflexion privée",
-    "description": "Réfléchissez à cinq catégories sensorielles imaginées et choisissez une prochaine étape pratique. Ce n'est ni un diagnostic ni une échelle validée."
+    "title": "Test HSP - Êtes-vous Hautement Sensible? Gratuit",
+    "description": "Test HSP : Bruit, lumière, toucher, émotions ou foule : qu'est-ce qui vous fatigue en premier ? Découvrez-le avec 20 scènes imaginées. Ce n'est ni un diagnostic médical ni une échelle HSP validée."
   },
   "a11y": {
     "skip": "Aller au contenu principal"
   },
   "app": {
-    "h1": "Préférences sensorielles HSP",
-    "subtitle": "Réflexion privée · pas un diagnostic",
-    "heroDesc": "Choisissez où vous vous arrêteriez dans cinq catégories sensorielles imaginées. Le résumé décrit seulement ces choix et ne détermine pas un statut HSP.",
-    "badge": "5 catégories imaginées",
-    "info1": "5 Catégories",
-    "info2": "~3 Min",
-    "info3": "Résultat Local",
-    "disclaimer": "Sans diagnostic, percentile, comparaison de population ni compte.",
-    "start": "Commencer la réflexion privée",
+    "h1": "Test HSP - Auto-évaluation Personne Hautement Sensible",
+    "subtitle": "Qu'est-ce qui vous fatigue en premier ?",
+    "heroDesc": "Lisez des scènes de plus en plus intenses et arrêtez-vous quand cela devient trop. Vous verrez quel sens se fatigue en premier et une chose à essayer aujourd'hui.",
+    "badge": "Auto-évaluation de l'hypersensibilité",
+    "info1": "5 sens",
+    "info2": "Environ 3 min",
+    "info3": "Sans inscription",
+    "disclaimer": "Pour s'amuser et mieux se connaître, pas un diagnostic. Vos réponses ne sont envoyées nulle part.",
+    "start": "Commencer le test",
     "loading": "Chargement...",
     "allTools": "Tout voir ↗"
   },
@@ -135,9 +135,9 @@
     "profileTitle": "Résumé de vos réponses",
     "radarTitle": "Revoir les choix par catégorie",
     "overallLevel": "Scènes non poursuivies",
-    "boundary": "Ce résumé local reflète uniquement vos choix dans des situations imaginées. Il ne détermine pas un statut HSP et ne vous compare pas aux autres.",
-    "retake": "Refaire la réflexion privée",
-    "moreTests": "Facultatif : autres activités",
+    "boundary": "Ce résultat montre seulement vos choix dans des scènes imaginées. Il ne dit pas si vous êtes hypersensible et ne vous compare pas aux autres.",
+    "retake": "Refaire le test",
+    "moreTests": "À essayer ensuite",
     "recommendedNext": "Étape suivante recommandée"
   },
   "share": {
@@ -167,7 +167,7 @@
     "introP1": "Vous lisez des scènes imaginées dans cinq catégories et vous vous arrêtez à votre limite. Le résultat décrit seulement ces choix. Ce n’est ni un questionnaire validé ni un diagnostic, et il ne vous compare pas aux autres.",
     "introNote": "Vos choix et votre score ne sont pas envoyés à l’outil d’analyse. Si les sensations sont graves, soudaines, persistantes ou dangereuses, demandez une aide professionnelle ou urgente.",
     "methodologyTitle": "Comment le résultat est calculé",
-    "methodologyDesc": "Il y a cinq catégories : le son, la lumière, le toucher, l’émotion et le social. Chacune compte quatre scènes de plus en plus intenses, soit 20 au total. Le pourcentage est la part des scènes que vous n’avez pas poursuivies, y compris celle où vous vous êtes arrêté·e. Si vous les poursuivez toutes, le résultat est 0 %. Un nombre plus élevé signifie un arrêt plus précoce.",
+    "methodologyDesc": "Il y a cinq catégories : le son, la lumière, le toucher, l’émotion et le social. Chacune compte quatre scènes de plus en plus intenses, soit 20 au total. Le résultat indique la catégorie où vous vous êtes arrêté le plus tôt. Les points pleins montrent combien de scènes vous pensez pouvoir supporter dans chacune.",
     "bandsTitle": "Ce que dit la recherche sur les groupes de sensibilité",
     "bandsNote": "Ces chiffres viennent d’une étude de 2018 menée auprès de 906 adultes ayant rempli l’échelle des personnes hautement sensibles (HSP). Ce test pose d’autres questions et ne peut donc pas vous dire à quel groupe vous appartenez.",
     "bandLowTitle": "Sensibilité faible, 29 % :",
@@ -192,16 +192,53 @@
     "reviewTeam": "Rédaction DopaBrain"
   },
   "button": {
-    "storyCard": "✨ Enregistrer la carte de profil sensoriel"
+    "storyCard": "Enregistrer l'image"
   },
   "curated": {
-    "badge": "LECTURE FONDÉE SUR DES PREUVES",
-    "title": "Littérature sélectionnée sur l'hypersensibilité",
+    "badge": "POUR ALLER PLUS LOIN",
+    "title": "Livres sur l'hypersensibilité",
     "book1Title": "Ces gens qui ont peur d'avoir peur (L'hypersensibilité)",
     "book1Desc": "Par le Dr Elaine N. Aron • L'ouvrage de référence sur la sensibilité du traitement sensoriel.",
     "book2Title": "Sensible : La force cachée des personnes très sensibles",
     "book2Desc": "Par Jenn Granneman & Andre Sólo • Développer l'empathie et l'intuition dans un monde rapide.",
     "readPill": "Voir la ressource ↗",
     "disclosure": "Liens affiliés : en tant que Partenaire Amazon, DopaBrain réalise un bénéfice sur les achats remplissant les conditions requises, sans surcoût pour vous."
+  },
+  "verdict": {
+    "lead": {
+      "sound": "Le bruit vous a fatigué en premier",
+      "visual": "La lumière et les écrans vous ont fatigué en premier",
+      "touch": "Le toucher vous a fatigué en premier",
+      "emotion": "Les émotions des autres vous ont fatigué en premier",
+      "social": "Les lieux très fréquentés vous ont fatigué en premier",
+      "two": "Deux choses vous ont fatigué en premier : {a}, {b}",
+      "many": "Plusieurs choses vous ont fatigué à peu près autant",
+      "none": "Vous avez traversé toutes les scènes"
+    },
+    "count": "Scènes que vous pensez pouvoir supporter : {n} sur 20.",
+    "stop": "Arrêt à « {s} »",
+    "all": "Sans souci jusqu'au bout",
+    "whenTitle": "Quand cela peut se remarquer",
+    "tryTitle": "À essayer",
+    "when": {
+      "sound": "Là où plusieurs sons se mêlent, votre concentration peut vite retomber.",
+      "visual": "Sous une lumière vive ou devant des écrans qui clignotent, les yeux et la tête peuvent se fatiguer d'abord.",
+      "touch": "Une étiquette ou un tissu rêche peut vous gêner toute la journée.",
+      "emotion": "Une histoire triste ou l'appel difficile d'un ami peut peser longtemps après.",
+      "social": "Même après un moment agréable entre amis, vous pouvez avoir envie d'être au calme.",
+      "many": "Plusieurs stimulations à la fois peuvent être plus dures qu'une seule.",
+      "none": "Vous ne vous êtes pas arrêté même dans les scènes intenses. Un jour de fatigue, vos réponses peuvent changer."
+    },
+    "try": {
+      "sound": "Gardez des bouchons d'oreilles ou un casque dans votre sac et prévoyez dix minutes de calme après une sortie bruyante.",
+      "visual": "Baissez la lumière d'un cran et réduisez la luminosité de l'écran. Une place face au mur ou à la fenêtre aide aussi.",
+      "touch": "Coupez les étiquettes et gardez une tenue confortable de secours. Portez d'abord les vêtements neufs une heure chez vous.",
+      "emotion": "Après un appel ou les informations, marchez un peu et notez quelles émotions sont les vôtres.",
+      "social": "Décidez de l'heure du retour avant de partir et gardez la matinée suivante libre.",
+      "many": "Là où vous êtes, réduisez d'abord une seule chose : le bruit, la lumière ou le monde autour.",
+      "none": "Refaites le test un jour de fatigue et voyez si vous vous arrêtez ailleurs."
+    },
+    "saved": "Enregistrée",
+    "share": "Qu'est-ce qui vous fatigue en premier ? Test HSP"
   }
 }

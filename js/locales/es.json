@@ -1,21 +1,21 @@
 {
   "meta": {
-    "title": "Chequeo HSP de preferencias sensoriales - reflexión privada",
-    "description": "Reflexiona sobre cinco categorías sensoriales imaginadas y elige un siguiente paso práctico. No es un diagnóstico ni una escala validada."
+    "title": "Test PAS - ¿Eres una Persona Altamente Sensible? Gratis",
+    "description": "Test PAS: Sonido, luz, tacto, emociones o gente: ¿qué te agota primero? Descúbrelo con 20 escenas imaginadas. No es un diagnóstico médico ni una escala HSP validada."
   },
   "a11y": {
     "skip": "Saltar al contenido principal"
   },
   "app": {
-    "h1": "Chequeo HSP de preferencias sensoriales",
-    "subtitle": "Reflexión privada · no es un diagnóstico",
-    "heroDesc": "Elige dónde pararías en cinco categorías sensoriales imaginadas. El resumen solo describe esas elecciones y no determina si eres HSP.",
-    "badge": "5 categorías imaginadas",
-    "info1": "5 Categorías",
-    "info2": "~3 Min",
-    "info3": "Resultado Local",
-    "disclaimer": "Sin diagnóstico, percentil, comparación poblacional ni cuenta.",
-    "start": "Iniciar chequeo privado",
+    "h1": "Test HSP - Autoevaluación de Persona Altamente Sensible",
+    "subtitle": "¿Qué te agota primero?",
+    "heroDesc": "Lee escenas cada vez más intensas y detente donde te parezca demasiado. Verás qué sentido se cansa primero y algo que probar hoy.",
+    "badge": "Autoevaluación de alta sensibilidad",
+    "info1": "5 sentidos",
+    "info2": "Unos 3 min",
+    "info3": "Sin registro",
+    "disclaimer": "Para divertirte y conocerte, no es un diagnóstico. Tus respuestas no se envían a ningún sitio.",
+    "start": "Empezar el test",
     "loading": "Cargando...",
     "allTools": "Ver todo ↗"
   },
@@ -135,9 +135,9 @@
     "profileTitle": "Resumen de tus respuestas",
     "radarTitle": "Revisar elecciones por categoría",
     "overallLevel": "Escenas no continuadas",
-    "boundary": "Este resumen local refleja solo tus elecciones en situaciones imaginadas. No determina si eres HSP ni te compara con otras personas.",
-    "retake": "Repetir chequeo privado",
-    "moreTests": "Opcional: otras actividades",
+    "boundary": "Este resultado muestra solo lo que elegiste en escenas imaginadas. No decide si eres una persona altamente sensible ni te compara con otras.",
+    "retake": "Repetir el test",
+    "moreTests": "Qué probar ahora",
     "recommendedNext": "Siguiente paso recomendado"
   },
   "share": {
@@ -167,7 +167,7 @@
     "introP1": "Lees escenas imaginadas de cinco categorías y te detienes donde llegas a tu límite. El resultado describe solo esas elecciones. No es un cuestionario validado ni un diagnóstico, y no te compara con otras personas.",
     "introNote": "Tus elecciones y tu puntuación no se envían a la analítica. Si las sensaciones son graves, repentinas, persistentes o peligrosas, busca ayuda profesional o urgente.",
     "methodologyTitle": "Cómo se calcula el resultado",
-    "methodologyDesc": "Hay cinco categorías: sonido, luz, tacto, emoción y vida social. Cada una tiene cuatro escenas cada vez más intensas, 20 en total. El porcentaje es la parte de escenas que no continuaste, incluida aquella en la que te detuviste. Si continúas todas, el resultado es 0 %. Un número más alto significa que te detuviste antes.",
+    "methodologyDesc": "Hay cinco categorías: sonido, luz, tacto, emoción y vida social. Cada una tiene cuatro escenas cada vez más intensas, 20 en total. El resultado nombra la categoría donde paraste antes. Los puntos rellenos indican cuántas escenas elegiste como soportables en cada una.",
     "bandsTitle": "Qué dicen los estudios sobre los grupos de sensibilidad",
     "bandsNote": "Estas cifras proceden de un estudio de 2018 con 906 adultos que completaron la escala de personas altamente sensibles (HSP). Este test usa otras preguntas, así que no puede decirte a qué grupo perteneces.",
     "bandLowTitle": "Sensibilidad baja, 29 %:",
@@ -192,16 +192,53 @@
     "reviewTeam": "Redacción de DopaBrain"
   },
   "button": {
-    "storyCard": "✨ Guardar tarjeta de perfil sensorial"
+    "storyCard": "Guardar imagen"
   },
   "curated": {
-    "badge": "LECTURA BASADA EN EVIDENCIA",
-    "title": "Literatura recomendada sobre sensibilidad sensorial",
+    "badge": "PARA LEER MÁS",
+    "title": "Libros sobre la sensibilidad",
     "book1Title": "El don de la alta sensibilidad",
     "book1Desc": "Por la Dra. Elaine N. Aron • La obra fundamental sobre la sensibilidad de procesamiento sensorial.",
     "book2Title": "Sensible: El poder oculto de las personas altamente sensibles",
     "book2Desc": "Por Jenn Granneman y Andre Sólo • Abrazar la empatía y el procesamiento profundo en un mundo acelerado.",
     "readPill": "Ver recurso ↗",
     "disclosure": "Aviso de afiliación: como afiliado de Amazon, DopaBrain gana una comisión por las compras que cumplen los requisitos, sin coste adicional para ti."
+  },
+  "verdict": {
+    "lead": {
+      "sound": "Lo primero que te agotó fue el sonido",
+      "visual": "Lo primero que te agotó fueron la luz y las pantallas",
+      "touch": "Lo primero que te agotó fue el tacto",
+      "emotion": "Lo primero que te agotó fueron las emociones ajenas",
+      "social": "Lo primero que te agotó fueron los sitios con mucha gente",
+      "two": "Dos cosas te agotaron primero: {a}, {b}",
+      "many": "Varias cosas te agotaron más o menos igual",
+      "none": "Pasaste por todas las escenas"
+    },
+    "count": "Escenas que elegiste como soportables: {n} de 20.",
+    "stop": "Paraste en «{s}»",
+    "all": "Bien hasta el final",
+    "whenTitle": "Cuándo puedes notarlo",
+    "tryTitle": "Prueba esto",
+    "when": {
+      "sound": "Donde se mezclan varios sonidos, tu concentración puede perderse rápido.",
+      "visual": "Con luces fuertes o pantallas que parpadean, los ojos y la cabeza pueden cansarse primero.",
+      "touch": "Una etiqueta o una tela áspera pueden molestarte todo el día.",
+      "emotion": "Una historia triste o la llamada difícil de un amigo pueden pesarte mucho después.",
+      "social": "Incluso después de una reunión agradable puedes querer estar a solas.",
+      "many": "Varios estímulos a la vez pueden costarte más que uno solo.",
+      "none": "No paraste ni en las escenas intensas. En un día de cansancio tus respuestas pueden cambiar."
+    },
+    "try": {
+      "sound": "Lleva tapones o auriculares en el bolso y deja diez minutos de silencio tras un plan ruidoso.",
+      "visual": "Baja la luz un punto y reduce el brillo de la pantalla. También ayuda sentarse de cara a la pared o la ventana.",
+      "touch": "Corta las etiquetas y ten un conjunto cómodo de reserva. Ponte la ropa nueva una hora en casa primero.",
+      "emotion": "Tras una llamada o las noticias, camina un poco y anota qué emociones son tuyas y cuáles no.",
+      "social": "Decide a qué hora te irás antes de salir y deja libre la mañana siguiente.",
+      "many": "Donde estás ahora, reduce primero una sola cosa: el sonido, la luz o la gente.",
+      "none": "Repite el test cuando estés sin energía y mira si paras en otro punto."
+    },
+    "saved": "Guardada",
+    "share": "¿Qué te agota primero? Test HSP"
   }
 }

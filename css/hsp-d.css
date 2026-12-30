@@ -810,51 +810,36 @@ html[data-dopabrain-theme="d"] .hsp-test-card .stimulus-card {
     background: var(--d-accent-hover) !important;
 }
 
-/* Gauge Summary Card */
-.result-gauge-area {
-    width: 100% !important;
-    background: var(--d-surface) !important;
-    border: 1px solid var(--d-border) !important;
-    border-radius: var(--d-radius-card) !important;
-    padding: 28px 20px !important;
-    margin: 0 !important;
-    display: flex !important;
-    justify-content: center !important;
-}
-
-.gauge-inner {
-    background: var(--d-surface) !important;
-}
-
-.gauge-percent {
-    color: var(--d-ink) !important;
-    font-variant-numeric: tabular-nums;
-}
-
-.gauge-label {
-    color: var(--d-ink-muted) !important;
-}
-
-.result-breakdown,
-html[data-dopabrain-theme="d"] #screen-result .result-breakdown {
-    width: 100% !important;
-    max-width: 100% !important;
-    background: var(--d-surface) !important;
-    border: 1px solid var(--d-border) !important;
-    border-radius: 20px !important;
-    padding: 6px 18px !important;
-    margin: 0 !important;
-}
-
-.result-breakdown summary {
-    min-height: 48px;
-    display: flex;
+/* What tired first */
+#screen-result .verdict-count { margin: -8px 0 0; color: var(--d-ink-muted); font-size: 16px; text-align: center; }
+#screen-result .verdict-list { width: 100%; margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+#screen-result .verdict-list li {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 4px 12px;
     align-items: center;
-    justify-content: center;
-    font-weight: 700;
-    color: var(--d-ink) !important;
-    cursor: pointer;
+    padding: 12px 16px;
+    border: 1px solid var(--d-border);
+    border-radius: 16px;
+    background: var(--d-surface);
+    color: var(--d-ink);
 }
+#screen-result .verdict-list li.is-first { border: 2px solid var(--d-accent); }
+#screen-result .verdict-note { grid-column: 1 / -1; color: var(--d-ink-muted); font-size: 14px; }
+.verdict-dots { display: flex; gap: 6px; }
+.verdict-dots i { width: 12px; height: 12px; border-radius: 50%; border: 2px solid var(--d-accent); box-sizing: border-box; }
+.verdict-dots i.on { background: var(--d-accent); }
+#screen-result .verdict-card {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 20px;
+    border: 1px solid var(--d-border);
+    border-radius: 20px;
+    background: var(--d-surface);
+}
+#screen-result .verdict-card h3 { margin: 0 0 6px; color: var(--d-ink); font-size: 17px; }
+#screen-result .verdict-card p { margin: 0 0 18px; color: var(--d-ink); font-size: 16px; line-height: 1.6; }
+#screen-result .verdict-card p:last-child { margin-bottom: 0; }
 
 .share-buttons,
 html[data-dopabrain-theme="d"] #screen-result .share-buttons {
@@ -1026,3 +1011,16 @@ html[data-dopabrain-theme="d"] #screen-result .btn-retake {
     .hsp-stage-char { width: 100px; height: 92px; }
     .hsp-stage-pills { display: none; }
 }
+
+#screen-result #btn-retake { color: var(--d-ink) !important; }
+/* The intro ends with the same start button */
+#btn-start-end.btn-start { display: block; width: 100%; max-width: 420px; margin: 24px auto 0; }
+
+/* The full search heading is long: on phones it says what the badge said, so the badge goes and the start button stays on the first screen */
+@media (max-width: 700px) {
+    .hsp-intro-copy .hero-badge { display: none !important; }
+    .hsp-intro-copy .intro-title { font-size: 27px !important; overflow-wrap: anywhere; }
+}
+/* Phones up to 379 px: the logo stands for the name, so "All tools" fits. */
+@media (max-width: 379px) { .hsp-brand-name { display: none; } }
+html[data-theme="dark"] :is(#btn-start, #btn-story-card, #sensory-reset-link):not(#x) { color: #151221 !important; }

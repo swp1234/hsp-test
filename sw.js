@@ -1,4 +1,4 @@
-const CACHE_NAME = 'hsp-test-v21-option-d';
+const CACHE_NAME = 'hsp-test-v22-first-tired';
 const STATIC_ASSETS = [
     './',
     './index.html',
@@ -36,7 +36,7 @@ self.addEventListener('install', (event) => {
 
 self.addEventListener('activate', (event) => {
     event.waitUntil(caches.keys().then((keys) => Promise.all(
-        keys.filter((key) => key !== CACHE_NAME).map((key) => caches.delete(key))
+        keys.filter((key) => key.startsWith('hsp-test-') && key !== CACHE_NAME).map((key) => caches.delete(key))
     )));
     self.clients.claim();
 });
@@ -54,7 +54,7 @@ self.addEventListener('fetch', (event) => {
         }
         return response;
     }).catch(async () => {
-        const cached = await caches.match(request);
+        const cached = await caches.match(request, { ignoreSearch: true });
         if (cached) return cached;
         if (request.mode === 'navigate') return caches.match('./index.html');
         return Response.error();

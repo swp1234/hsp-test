@@ -362,18 +362,7 @@
 
     async function copyCard() {
         const value = cardText();
-        try {
-            await navigator.clipboard.writeText(value);
-        } catch (_) {
-            const area = document.createElement('textarea');
-            area.value = value;
-            area.style.position = 'fixed';
-            area.style.opacity = '0';
-            document.body.appendChild(area);
-            area.select();
-            document.execCommand('copy');
-            area.remove();
-        }
+        if (!await SaveShare.copy(value)) return;
         elements.status.textContent = t('copied');
         track('sensory_reset_copy');
     }
@@ -468,10 +457,7 @@
         ctx.font = '600 26px system-ui, -apple-system, sans-serif';
         ctx.fillText('dopabrain.com/hsp-test/reset.html', 96, 1820);
 
-        const a = document.createElement('a');
-        a.href = canvas.toDataURL('image/png');
-        a.download = `sensory-reset-card-${language}.png`;
-        a.click();
+        if (!SaveShare.download(SaveShare.png(canvas), `sensory-reset-card-${language}.png`)) return;
         elements.status.textContent = t('cardSaved');
         track('sensory_reset_story_card');
     }
